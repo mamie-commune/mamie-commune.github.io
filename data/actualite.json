@@ -1,6 +1,6 @@
 {
-  "maj": "2026-11-28",
-  "titresLus": 150,
+  "maj": "2026-11-29",
+  "titresLus": 145,
   "themes": [
     {
       "id": "terre",
@@ -8,10 +8,10 @@
       "score": 13,
       "titres": [
         {
-          "titre": "« La sécheresse les a empêchés de pousser » : les sapins de Noël français, menacés par le chaos climatique",
-          "url": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
-          "source": "Reporterre",
-          "date": "2026-11-28"
+          "titre": "« Sans eau, aucune production n’est possible » : en Bretagne, les conserveries dans la tourmente climatique",
+          "url": "https://www.humanite.fr/environnement/bretagne/sans-eau-aucune-production-nest-possible-en-bretagne-les-conserveries-dans-la-tourmente-climatique",
+          "source": "L'Humanité",
+          "date": "2026-11-29"
         },
         {
           "titre": "« Inspection citoyenne » chez Syngenta : 4 pesticides interdits retrouvés",
@@ -30,73 +30,23 @@
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 9,
+      "score": 10,
       "titres": [
         {
-          "titre": "Un très proche de Marine Le Pen soupçonné d’être le destinataire des fuites du ministère de l’Intérieur",
-          "url": "https://www.humanite.fr/politique/extreme-droite/un-tres-proche-de-marine-le-pen-soupconne-detre-le-destinataire-des-fuites-du-ministere-de-linterieur",
+          "titre": "Contre le RN, rien n’est joué : nos médias s’unissent face à l’extrême droite | ÇA IRA !",
+          "url": "https://www.humanite.fr/medias/blast/contre-le-rn-rien-nest-joue-nos-medias-sunissent-face-a-lextreme-droite-ca-ira",
           "source": "L'Humanité",
-          "date": "2026-11-28"
+          "date": "2026-11-29"
         },
         {
-          "titre": "En Isère, la préfecture interdit un concert du réseau néonazi Blood and Honour",
-          "url": "https://www.humanite.fr/politique/extreme-droite/en-isere-la-prefecture-interdit-un-concert-du-reseau-neonazi-blood-and-honour",
-          "source": "L'Humanité",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "La préfecture de l'Isère interdit un concert organisé par \"une mouvance identitaire nationaliste, voire néonazie\" samedi",
-          "url": "https://www.franceinfo.fr/faits-divers/la-prefecture-de-l-isere-interdit-un-concert-organise-par-une-mouvance-identitaire-nationaliste-voire-neonazie-samedi_8303742.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "exil",
-      "nom": "l'exil et les frontières",
-      "score": 4,
-      "titres": [
-        {
-          "titre": "L'état de catastrophe naturelle reconnu pour 227 communes du Pas-de-Calais après les intempéries du mois de novembre",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-etat-de-catastrophe-naturelle-reconnu-pour-227-communes-du-pas-de-calais-apres-les-intemperies-du-mois-de-novembre_8304426.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "\"On nous a traités de fascistes\" : des affrontements éclatent en marge d'un banquet du Canon français à Biarritz",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-nous-a-traites-de-fascistes-des-affrontements-en-marge-d-un-banquet-du-canon-francais-a-biarritz_8305047.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
           "date": "2026-11-28"
         },
         {
-          "titre": "Reporters sans frontières demande la suspension de CNews pour un mois",
-          "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
-          "source": "Basta!",
-          "date": "2026-11-27"
-        },
-        {
-          "titre": "L’image : aux Îles Canaries, des arrivées d’exilés en hausse",
-          "url": "https://www.politis.fr/api/proxy/?articleID=530148",
-          "source": "Politis",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 4,
-      "titres": [
-        {
-          "titre": "Les outre-mer, passage obligé à quelques mois du premier tour de la présidentielle",
-          "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/les-outre-mer-passage-oblige-a-quelques-mois-du-premier-tour-de-la-presidentielle_8281889.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "Élections municipales à Taïwan : qui est Puma Shen, le candidat à Taipei qui a fait de la lutte contre les ingérences chinoises un business",
-          "url": "https://www.humanite.fr/monde/asie/elections-municipales-a-taiwan-qui-est-puma-shen-le-candidat-a-taipei-qui-a-fait-de-la-lutte-contre-les-ingerences-chinoises-un-business",
-          "source": "L'Humanité",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "Règle d’or d’Emmanuel Macron : un verrou économique à la veille de la présidentielle",
-          "url": "https://www.humanite.fr/politique/austerite/regle-dor-demmanuel-macron-un-verrou-economique-a-la-veille-de-la-presidentielle",
+          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
+          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
           "source": "L'Humanité",
           "date": "2026-11-28"
         }
@@ -105,8 +55,14 @@
     {
       "id": "greve",
       "nom": "les grèves",
-      "score": 3,
+      "score": 4,
       "titres": [
+        {
+          "titre": "Retraites : le caillou dans la chaussure du RN",
+          "url": "https://www.humanite.fr/social-et-economie/rassemblement-national/retraites-le-caillou-dans-la-chaussure-du-rn",
+          "source": "L'Humanité",
+          "date": "2026-11-28"
+        },
         {
           "titre": "Avant la grève du 1er décembre, le patronat refuse toujours d'augmenter les salaires",
           "url": "https://basta.media/Avant-greve-du-1er-decembre-patronat-refuse-toujours-augmenter-salaires",
@@ -118,11 +74,30 @@
           "url": "https://reporterre.net/1-million-de-grevistes-les-ouvrieres-du-textile-luttent-contre-leurs-salaires-miserables",
           "source": "Reporterre",
           "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "exil",
+      "nom": "l'exil et les frontières",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Reporters sans frontières demande la suspension de CNews pour un mois",
+          "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
+          "source": "Basta!",
+          "date": "2026-11-27"
         },
         {
-          "titre": "Moins payés qu'en Belgique, Allemagne, Pays-Bas… pourquoi les salaires sont plus bas en France et comment les augmenter",
-          "url": "https://basta.media/Moins-payes-qu-en-Belgique-Allemagne-Pays-Bas-pourquoi-salaires-plus-bas-en-france-comment-les-augmenter",
-          "source": "Basta!",
+          "titre": "L’image : aux Îles Canaries, des arrivées d’exilés en hausse",
+          "url": "https://www.politis.fr/api/proxy/?articleID=530148",
+          "source": "Politis",
+          "date": "2026-11-27"
+        },
+        {
+          "titre": "La justice suspend les travaux du centre de rétention administrative de Nantes",
+          "url": "https://reporterre.net/La-justice-suspend-les-travaux-du-centre-de-retention-administrative-de-Nantes",
+          "source": "Reporterre",
           "date": "2026-11-23"
         }
       ]
@@ -130,11 +105,17 @@
     {
       "id": "feminisme",
       "nom": "les violences faites aux femmes",
-      "score": 2,
+      "score": 3,
       "titres": [
         {
-          "titre": "Féministes, faisons front face à l’offensive réactionnaire",
-          "url": "https://www.humanite.fr/feminisme/feminisme/feministes-faisons-front-face-a-loffensive-reactionnaire",
+          "titre": "TEMOIGNAGES. \"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles",
+          "url": "https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
+          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
           "source": "L'Humanité",
           "date": "2026-11-28"
         },
@@ -143,6 +124,31 @@
           "url": "https://www.politis.fr/api/proxy/?articleID=531348",
           "source": "Politis",
           "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Présidentielle 2027 : pourquoi le chanteur Renaud votera pour Fabien Roussel",
+          "url": "https://www.humanite.fr/culture-et-savoir/fabien-roussel/presidentielle-2027-pourquoi-le-chanteur-renaud-votera-pour-fabien-roussel",
+          "source": "L'Humanité",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
+          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
+          "source": "L'Humanité",
+          "date": "2026-11-28"
+        },
+        {
+          "titre": "États-Unis : boostée par son succès électoral, la nouvelle gauche met le cap vers la présidentielle",
+          "url": "https://reporterre.net/Etats-Unis-boostee-par-son-succes-electoral-la-nouvelle-gauche-met-le-cap-vers-la",
+          "source": "Reporterre",
+          "date": "2026-11-23"
         }
       ]
     },

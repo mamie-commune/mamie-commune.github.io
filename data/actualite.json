@@ -1,173 +1,148 @@
 {
-  "maj": "2026-11-29",
-  "titresLus": 145,
+  "maj": "2026-12-01",
+  "titresLus": 140,
   "themes": [
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 13,
+      "score": 8,
       "titres": [
         {
-          "titre": "« Sans eau, aucune production n’est possible » : en Bretagne, les conserveries dans la tourmente climatique",
-          "url": "https://www.humanite.fr/environnement/bretagne/sans-eau-aucune-production-nest-possible-en-bretagne-les-conserveries-dans-la-tourmente-climatique",
-          "source": "L'Humanité",
-          "date": "2026-11-29"
-        },
-        {
-          "titre": "« Inspection citoyenne » chez Syngenta : 4 pesticides interdits retrouvés",
-          "url": "https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves",
-          "source": "Reporterre",
-          "date": "2026-11-27"
-        },
-        {
-          "titre": "Un pesticide interdit risque de revenir en catimini... pour le plus grand bonheur des betteraviers",
-          "url": "https://reporterre.net/La-guerre-des-betteraves-le-gouvernement-parviendra-t-il-a-reintroduire-un-pesticide",
-          "source": "Reporterre",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
-      "score": 10,
-      "titres": [
-        {
-          "titre": "Contre le RN, rien n’est joué : nos médias s’unissent face à l’extrême droite | ÇA IRA !",
-          "url": "https://www.humanite.fr/medias/blast/contre-le-rn-rien-nest-joue-nos-medias-sunissent-face-a-lextreme-droite-ca-ira",
-          "source": "L'Humanité",
-          "date": "2026-11-29"
-        },
-        {
-          "titre": "\"On nous a traités de fascistes\" : des affrontements éclatent en marge d'un banquet du Canon français à Biarritz",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-nous-a-traites-de-fascistes-des-affrontements-en-marge-d-un-banquet-du-canon-francais-a-biarritz_8305047.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Sécheresse sans précédent en Martinique",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/secheresse-sans-precedent-en-martinique_8309337.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-11-28"
+          "date": "2026-12-01"
         },
         {
-          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
-          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
-          "source": "L'Humanité",
-          "date": "2026-11-28"
+          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
+          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
+          "source": "Reporterre",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "\"Les cours d'eau ne sont pas alimentés\" : sécheresse sans précédent en Martinique",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-cours-d-eau-ne-sont-pas-alimentes-secheresse-sans-precedent-en-martinique_8307588.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-11-30"
         }
       ]
     },
     {
       "id": "greve",
       "nom": "les grèves",
-      "score": 4,
+      "score": 7,
       "titres": [
         {
-          "titre": "Retraites : le caillou dans la chaussure du RN",
-          "url": "https://www.humanite.fr/social-et-economie/rassemblement-national/retraites-le-caillou-dans-la-chaussure-du-rn",
+          "titre": "Le Smic passe à 1 502 euros ce 1er décembre : une bonne nouvelle pour les salariés et les entreprises ?",
+          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/le-smic-passe-a-1-502-euros-ce-1er-decembre-une-bonne-nouvelle-pour-les-salaries-et-les-entreprises_8309646.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
+          "url": "https://www.franceinfo.fr/economie/greve/greve/greve-du-1er-decembre-a-nice-une-mobilisation-en-baisse-en-raison-des-salaires-mais-des-revendications-intactes_8309592.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "« Je vais faire comment demain si l’usine ferme ? » : à Vendôme, les salariés de Bosch en grève depuis 6 semaines",
+          "url": "https://www.humanite.fr/social-et-economie/bosch/je-vais-faire-comment-demain-si-lusine-ferme-a-vendome-les-salaries-de-bosch-en-greve-depuis-6-semaines",
           "source": "L'Humanité",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "Avant la grève du 1er décembre, le patronat refuse toujours d'augmenter les salaires",
-          "url": "https://basta.media/Avant-greve-du-1er-decembre-patronat-refuse-toujours-augmenter-salaires",
-          "source": "Basta!",
-          "date": "2026-11-27"
-        },
-        {
-          "titre": "1 million de grévistes : les ouvrières du textile luttent contre leurs salaires misérables",
-          "url": "https://reporterre.net/1-million-de-grevistes-les-ouvrieres-du-textile-luttent-contre-leurs-salaires-miserables",
-          "source": "Reporterre",
-          "date": "2026-11-26"
+          "date": "2026-12-01"
         }
       ]
     },
     {
       "id": "exil",
       "nom": "l'exil et les frontières",
-      "score": 3,
+      "score": 5,
       "titres": [
         {
-          "titre": "Reporters sans frontières demande la suspension de CNews pour un mois",
-          "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
-          "source": "Basta!",
-          "date": "2026-11-27"
-        },
-        {
-          "titre": "L’image : aux Îles Canaries, des arrivées d’exilés en hausse",
-          "url": "https://www.politis.fr/api/proxy/?articleID=530148",
-          "source": "Politis",
-          "date": "2026-11-27"
-        },
-        {
-          "titre": "La justice suspend les travaux du centre de rétention administrative de Nantes",
-          "url": "https://reporterre.net/La-justice-suspend-les-travaux-du-centre-de-retention-administrative-de-Nantes",
-          "source": "Reporterre",
-          "date": "2026-11-23"
-        }
-      ]
-    },
-    {
-      "id": "feminisme",
-      "nom": "les violences faites aux femmes",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "TEMOIGNAGES. \"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles",
-          "url": "https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-11-29"
+          "date": "2026-12-01"
         },
         {
-          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
-          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
+          "titre": "Après les inondations dans le Pas-de-Calais, des sinistrés font appel à des experts indépendants pour évaluer les dégâts",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/apres-les-inondations-dans-le-pas-de-calais-des-sinistres-font-appel-a-des-experts-independants-pour-evaluer-les-degats_8309679.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "« Étrange hiver » : le metteur en scène Lazare dénonce la mise à l’écart d’artistes issus de l’immigration",
+          "url": "https://www.humanite.fr/en-debat/lazare/etrange-hiver-le-metteur-en-scene-lazare-denonce-la-mise-a-lecart-dartistes-issus-de-limmigration",
           "source": "L'Humanité",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "Manifestation du 28 novembre : derrière le vernis féministe de Némesis, le racisme décomplexé",
-          "url": "https://www.politis.fr/api/proxy/?articleID=531348",
-          "source": "Politis",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         }
       ]
     },
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 3,
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
+      "score": 5,
       "titres": [
         {
-          "titre": "Présidentielle 2027 : pourquoi le chanteur Renaud votera pour Fabien Roussel",
-          "url": "https://www.humanite.fr/culture-et-savoir/fabien-roussel/presidentielle-2027-pourquoi-le-chanteur-renaud-votera-pour-fabien-roussel",
-          "source": "L'Humanité",
-          "date": "2026-11-29"
-        },
-        {
-          "titre": "« La présidentielle risque de tout faire basculer » : à Paris, la détermination des féministes à combattre l’extrême droite",
-          "url": "https://www.humanite.fr/societe/feminicides/la-presidentielle-risque-de-tout-faire-basculer-a-paris-la-determination-des-feministes-a-combattre-lextreme-droite",
-          "source": "L'Humanité",
-          "date": "2026-11-28"
-        },
-        {
-          "titre": "États-Unis : boostée par son succès électoral, la nouvelle gauche met le cap vers la présidentielle",
-          "url": "https://reporterre.net/Etats-Unis-boostee-par-son-succes-electoral-la-nouvelle-gauche-met-le-cap-vers-la",
+          "titre": "« Au Pays basque, on n'a pas la mémoire courte » : 2 300 personnes font barrage à un banquet de l'extrême droite",
+          "url": "https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de",
           "source": "Reporterre",
-          "date": "2026-11-23"
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "« Nous passons du côté obscur de l'histoire » : avec l'extrême droite au pouvoir, l'Espagne dit adieu à la transition écologique",
+          "url": "https://reporterre.net/Nous-passons-du-cote-obscur-de-l-histoire-avec-l-extreme-droite-au-pouvoir-l-Espagne-dit",
+          "source": "Reporterre",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Face à l’extrême droite, faire réseau pour continuer d’agir",
+          "url": "https://www.politis.fr/api/proxy/?articleID=528892",
+          "source": "Politis",
+          "date": "2026-11-27"
         }
       ]
     },
     {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
-      "score": 2,
+      "score": 3,
       "titres": [
+        {
+          "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
+          "url": "https://reporterre.net/L-ecole-est-l-organe-de-reproduction-d-une-societe-mort-nee-ce-pionnier-de-l-ecologie",
+          "source": "Reporterre",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Manifestation du 1er décembre : à Paris, des lycéens et étudiants décidés à poursuivre le mouvement",
+          "url": "https://www.humanite.fr/societe/droit-de-greve/manifestation-du-1er-decembre-a-paris-des-lyceens-et-etudiants-decides-a-poursuivre-le-mouvement",
+          "source": "L'Humanité",
+          "date": "2026-12-01"
+        },
         {
           "titre": "Mouvement lycéen : à Grenoble, une prof de SES et une documentaliste convoquées par le rectorat",
           "url": "https://basta.media/mouvement-lyceen-Grenoble-enseignante-documentaliste-convoquees-rectorat",
           "source": "Basta!",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "feminisme",
+      "nom": "les violences faites aux femmes",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "L'ancien instituteur d'une école catholique de Bordeaux jugé pour viols et agressions sexuelles sur mineurs",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-ancien-instituteur-d-une-ecole-catholique-de-bordeaux-juge-pour-viols-et-agressions-sexuelles-sur-mineurs_8307528.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-11-30"
         },
         {
-          "titre": "Cédric Herrou, paysan et militant, placé en garde à vue après une vidéo de soutien aux lycéens",
-          "url": "https://reporterre.net/Cedric-Herrou-paysan-et-militant-place-en-garde-a-vue-apres-une-video-de-soutien-aux",
-          "source": "Reporterre",
-          "date": "2026-11-23"
+          "titre": "Manifestation du 28 novembre : derrière le vernis féministe de Némesis, le racisme décomplexé",
+          "url": "https://www.politis.fr/api/proxy/?articleID=531348",
+          "source": "Politis",
+          "date": "2026-11-27"
         }
       ]
     }

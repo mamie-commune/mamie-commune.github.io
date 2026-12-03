@@ -1,29 +1,29 @@
 {
-  "maj": "2026-12-01",
-  "titresLus": 140,
+  "maj": "2026-12-03",
+  "titresLus": 144,
   "themes": [
     {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 8,
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
+      "score": 9,
       "titres": [
         {
-          "titre": "Sécheresse sans précédent en Martinique",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/secheresse-sans-precedent-en-martinique_8309337.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
+          "url": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-01"
+          "date": "2026-12-02"
         },
         {
-          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
-          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
-          "source": "Reporterre",
-          "date": "2026-12-01"
+          "titre": "REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-02"
         },
         {
-          "titre": "\"Les cours d'eau ne sont pas alimentés\" : sécheresse sans précédent en Martinique",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-cours-d-eau-ne-sont-pas-alimentes-secheresse-sans-precedent-en-martinique_8307588.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-11-30"
+          "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
+          "url": "https://www.politis.fr/api/proxy/?articleID=533004",
+          "source": "Politis",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -33,21 +33,46 @@
       "score": 7,
       "titres": [
         {
-          "titre": "Le Smic passe à 1 502 euros ce 1er décembre : une bonne nouvelle pour les salariés et les entreprises ?",
-          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/le-smic-passe-a-1-502-euros-ce-1er-decembre-une-bonne-nouvelle-pour-les-salaries-et-les-entreprises_8309646.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-01"
-        },
-        {
-          "titre": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
-          "url": "https://www.franceinfo.fr/economie/greve/greve/greve-du-1er-decembre-a-nice-une-mobilisation-en-baisse-en-raison-des-salaires-mais-des-revendications-intactes_8309592.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-01"
-        },
-        {
-          "titre": "« Je vais faire comment demain si l’usine ferme ? » : à Vendôme, les salariés de Bosch en grève depuis 6 semaines",
-          "url": "https://www.humanite.fr/social-et-economie/bosch/je-vais-faire-comment-demain-si-lusine-ferme-a-vendome-les-salaries-de-bosch-en-greve-depuis-6-semaines",
+          "titre": "Salut nazi et propos racistes de douaniers : les syndicats dénoncent un « dysfonctionnement systémique majeur »",
+          "url": "https://www.humanite.fr/social-et-economie/douane/salut-nazi-et-propos-racistes-de-douaniers-les-syndicats-denoncent-un-dysfonctionnement-systemique-majeur",
           "source": "L'Humanité",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "« Une guerre totale contre les syndicats » : en Tunisie, des travailleurs licenciés et traînés en justice pour avoir fait grève",
+          "url": "https://www.humanite.fr/monde/kais-saied/une-guerre-totale-contre-les-syndicats-en-tunisie-des-travailleurs-licencies-et-traines-en-justice-pour-avoir-fait-greve",
+          "source": "L'Humanité",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "AFP : les salariés lèvent leur grève contre le plan d’économies de 12 millions d’euros",
+          "url": "https://www.humanite.fr/medias/afp/afp-les-salaries-se-mettent-en-greve-contre-un-gros-plan-economique",
+          "source": "L'Humanité",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 7,
+      "titres": [
+        {
+          "titre": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
+          "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Feu vert pour le nucléaire : Macron avait pris sa décision avant même que les scénarios de RTE sortent",
+          "url": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
+          "source": "Reporterre",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
+          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
+          "source": "Reporterre",
           "date": "2026-12-01"
         }
       ]
@@ -55,75 +80,50 @@
     {
       "id": "exil",
       "nom": "l'exil et les frontières",
-      "score": 5,
+      "score": 4,
       "titres": [
         {
-          "titre": "Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
+          "url": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-01"
+          "date": "2026-12-02"
         },
         {
-          "titre": "Après les inondations dans le Pas-de-Calais, des sinistrés font appel à des experts indépendants pour évaluer les dégâts",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/apres-les-inondations-dans-le-pas-de-calais-des-sinistres-font-appel-a-des-experts-independants-pour-evaluer-les-degats_8309679.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-01"
-        },
-        {
-          "titre": "« Étrange hiver » : le metteur en scène Lazare dénonce la mise à l’écart d’artistes issus de l’immigration",
-          "url": "https://www.humanite.fr/en-debat/lazare/etrange-hiver-le-metteur-en-scene-lazare-denonce-la-mise-a-lecart-dartistes-issus-de-limmigration",
-          "source": "L'Humanité",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
-      "score": 5,
-      "titres": [
-        {
-          "titre": "« Au Pays basque, on n'a pas la mémoire courte » : 2 300 personnes font barrage à un banquet de l'extrême droite",
-          "url": "https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de",
-          "source": "Reporterre",
-          "date": "2026-11-30"
-        },
-        {
-          "titre": "« Nous passons du côté obscur de l'histoire » : avec l'extrême droite au pouvoir, l'Espagne dit adieu à la transition écologique",
-          "url": "https://reporterre.net/Nous-passons-du-cote-obscur-de-l-histoire-avec-l-extreme-droite-au-pouvoir-l-Espagne-dit",
-          "source": "Reporterre",
-          "date": "2026-11-30"
-        },
-        {
-          "titre": "Face à l’extrême droite, faire réseau pour continuer d’agir",
-          "url": "https://www.politis.fr/api/proxy/?articleID=528892",
+          "titre": "7 décembre : Politis à la réunion publique sur la rétention administrative des personnes étrangères",
+          "url": "https://www.politis.fr/api/proxy/?articleID=533607",
           "source": "Politis",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Reporters sans frontières demande la suspension de CNews",
+          "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
+          "source": "Basta!",
           "date": "2026-11-27"
         }
       ]
     },
     {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
+      "id": "vie-chere",
+      "nom": "la vie chère",
       "score": 3,
       "titres": [
         {
-          "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
-          "url": "https://reporterre.net/L-ecole-est-l-organe-de-reproduction-d-une-societe-mort-nee-ce-pionnier-de-l-ecologie",
-          "source": "Reporterre",
-          "date": "2026-12-01"
+          "titre": "\"Les Corses payent trop cher\" les carburants, estime le député Paul-André Colombani, auteur d'un rapport sur les prix",
+          "url": "https://www.franceinfo.fr/economie/automobile/essence/les-corses-payent-trop-cher-les-carburants-estime-le-depute-paul-andre-colombani-auteur-d-un-rapport-sur-les-prix_8310726.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-02"
         },
         {
-          "titre": "Manifestation du 1er décembre : à Paris, des lycéens et étudiants décidés à poursuivre le mouvement",
-          "url": "https://www.humanite.fr/societe/droit-de-greve/manifestation-du-1er-decembre-a-paris-des-lyceens-et-etudiants-decides-a-poursuivre-le-mouvement",
+          "titre": "L’Allemagne pérennise un plafond sur les prix des carburants",
+          "url": "https://www.humanite.fr/monde/allemagne/lallemagne-perennise-un-plafond-sur-les-prix-des-carburants",
           "source": "L'Humanité",
-          "date": "2026-12-01"
+          "date": "2026-12-02"
         },
         {
-          "titre": "Mouvement lycéen : à Grenoble, une prof de SES et une documentaliste convoquées par le rectorat",
-          "url": "https://basta.media/mouvement-lyceen-Grenoble-enseignante-documentaliste-convoquees-rectorat",
-          "source": "Basta!",
-          "date": "2026-11-25"
+          "titre": "Prisons : un loyer à 5 euros par jour ?",
+          "url": "https://www.politis.fr/api/proxy/?articleID=532586",
+          "source": "Politis",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -133,16 +133,54 @@
       "score": 2,
       "titres": [
         {
-          "titre": "L'ancien instituteur d'une école catholique de Bordeaux jugé pour viols et agressions sexuelles sur mineurs",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-ancien-instituteur-d-une-ecole-catholique-de-bordeaux-juge-pour-viols-et-agressions-sexuelles-sur-mineurs_8307528.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-11-30"
+          "titre": "Trans Musicales de Rennes : des victimes témoignent de violences sexuelles dans un groupe de musique bretonne",
+          "url": "https://basta.media/Trans-Musicales-de-Rennes-des-victimes-temoignent-de-violences-sexuelles-dans-groupe-de-musique-bretonne-bagad",
+          "source": "Basta!",
+          "date": "2026-12-02"
         },
         {
           "titre": "Manifestation du 28 novembre : derrière le vernis féministe de Némesis, le racisme décomplexé",
           "url": "https://www.politis.fr/api/proxy/?articleID=531348",
           "source": "Politis",
           "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Mouvement lycéen : « Comment faire confiance à la police après ça ? », témoignages d’une génération gardée à vue",
+          "url": "https://www.humanite.fr/societe/etudiants/mouvement-lyceen-comment-faire-confiance-a-la-police-apres-ca-temoignages-dune-generation-gardee-a-vue",
+          "source": "L'Humanité",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
+          "url": "https://reporterre.net/L-ecole-est-l-organe-de-reproduction-d-une-societe-mort-nee-ce-pionnier-de-l-ecologie",
+          "source": "Reporterre",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "\"Il faut attendre les élections\" : les craintes du festival des Trans Musicales de Rennes sur le financement public des prochaines années",
+          "url": "https://www.franceinfo.fr/culture/musique/trans-musicales/il-faut-attendre-les-elections-les-craintes-du-festival-des-trans-musicales-de-rennes-sur-le-financement-public-des-prochaines-annees_8310666.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
+          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
+          "source": "Reporterre",
+          "date": "2026-12-02"
         }
       ]
     }

@@ -1,23 +1,48 @@
 {
-  "maj": "2026-12-03",
-  "titresLus": 144,
+  "maj": "2026-12-04",
+  "titresLus": 140,
   "themes": [
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 8,
+      "titres": [
+        {
+          "titre": "\"Elle le trouve glacial\" : l'agriculteur dont la ferme a été fouillée dans le cadre de l'affaire Marion Wagon, avait croisé la route d'une autre disparue",
+          "url": "https://www.franceinfo.fr/faits-divers/elle-le-trouve-glacial-l-agriculteur-dont-la-ferme-a-ete-fouillee-dans-le-cadre-de-l-affaire-marion-wagon-avait-croise-la-route-d-une-autre-disparue_8313312.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Empreinte 2050 : le plan du PCF pour transformer le climat et la société",
+          "url": "https://www.humanite.fr/environnement/amar-bellal/empreinte-2050-le-plan-du-pcf-pour-transformer-le-climat-et-la-societe",
+          "source": "L'Humanité",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Les Pays-Bas hier, le Danemark aujourd’hui : l’inquiétant élargissement du parapluie nucléaire français",
+          "url": "https://www.humanite.fr/monde/armes-nucleaires/les-pays-bas-hier-le-danemark-aujourdhui-linquietant-elargissement-du-parapluie-nucleaire-francais",
+          "source": "L'Humanité",
+          "date": "2026-12-03"
+        }
+      ]
+    },
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 9,
+      "score": 7,
       "titres": [
         {
-          "titre": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
-          "url": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Jordan Bardella envisage de déposer plainte \"pour des agressions physiques, des violences\" après le blocage de son convoi en Guadeloupe",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-02"
+          "date": "2026-12-04"
         },
         {
-          "titre": "REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
-          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "REPORTAGE. \"On voudrait un changement radical\" : en Guadeloupe, Jordan Bardella accueilli par les militants RN au premier jour d'une discrète visite",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/on-voudrait-un-changement-radical-en-guadeloupe-jordan-bardella-accueilli-par-les-militants-rn-mais-chahute-par-des-opposants_8312475.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
           "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
@@ -28,66 +53,35 @@
       ]
     },
     {
-      "id": "greve",
-      "nom": "les grèves",
-      "score": 7,
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 4,
       "titres": [
         {
-          "titre": "Salut nazi et propos racistes de douaniers : les syndicats dénoncent un « dysfonctionnement systémique majeur »",
-          "url": "https://www.humanite.fr/social-et-economie/douane/salut-nazi-et-propos-racistes-de-douaniers-les-syndicats-denoncent-un-dysfonctionnement-systemique-majeur",
+          "titre": "Présidentielle 2027 : pourquoi le scénario pour la gauche est loin d’être écrit",
+          "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-pourquoi-le-scenario-pour-la-gauche-est-loin-detre-ecrit",
           "source": "L'Humanité",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "titre": "« Une guerre totale contre les syndicats » : en Tunisie, des travailleurs licenciés et traînés en justice pour avoir fait grève",
-          "url": "https://www.humanite.fr/monde/kais-saied/une-guerre-totale-contre-les-syndicats-en-tunisie-des-travailleurs-licencies-et-traines-en-justice-pour-avoir-fait-greve",
+          "titre": "Denis Öztorun, porte-parole de Fabien Roussel : « Il y a une urgence vitale à ce que la gauche remporte cette présidentielle »",
+          "url": "https://www.humanite.fr/politique/denis-oztorun/denis-oztorun-porte-parole-de-fabien-roussel-il-y-a-une-urgence-vitale-a-ce-que-la-gauche-remporte-cette-presidentielle",
           "source": "L'Humanité",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "titre": "AFP : les salariés lèvent leur grève contre le plan d’économies de 12 millions d’euros",
-          "url": "https://www.humanite.fr/medias/afp/afp-les-salaries-se-mettent-en-greve-contre-un-gros-plan-economique",
+          "titre": "Élections professionnelles : 5,8 millions de fonctionnaires appelés aux urnes pour défendre leurs droits",
+          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-professionnelles-58-millions-de-fonctionnaires-appeles-aux-urnes-pour-defendre-leurs-droits",
           "source": "L'Humanité",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 7,
-      "titres": [
-        {
-          "titre": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
-          "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "Feu vert pour le nucléaire : Macron avait pris sa décision avant même que les scénarios de RTE sortent",
-          "url": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
-          "source": "Reporterre",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
-          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
-          "source": "Reporterre",
-          "date": "2026-12-01"
+          "date": "2026-12-03"
         }
       ]
     },
     {
       "id": "exil",
       "nom": "l'exil et les frontières",
-      "score": 4,
+      "score": 2,
       "titres": [
-        {
-          "titre": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
-          "url": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-02"
-        },
         {
           "titre": "7 décembre : Politis à la réunion publique sur la rétention administrative des personnes étrangères",
           "url": "https://www.politis.fr/api/proxy/?articleID=533607",
@@ -99,31 +93,6 @@
           "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
           "source": "Basta!",
           "date": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "vie-chere",
-      "nom": "la vie chère",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "\"Les Corses payent trop cher\" les carburants, estime le député Paul-André Colombani, auteur d'un rapport sur les prix",
-          "url": "https://www.franceinfo.fr/economie/automobile/essence/les-corses-payent-trop-cher-les-carburants-estime-le-depute-paul-andre-colombani-auteur-d-un-rapport-sur-les-prix_8310726.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "L’Allemagne pérennise un plafond sur les prix des carburants",
-          "url": "https://www.humanite.fr/monde/allemagne/lallemagne-perennise-un-plafond-sur-les-prix-des-carburants",
-          "source": "L'Humanité",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "Prisons : un loyer à 5 euros par jour ?",
-          "url": "https://www.politis.fr/api/proxy/?articleID=532586",
-          "source": "Politis",
-          "date": "2026-12-01"
         }
       ]
     },
@@ -147,40 +116,21 @@
       ]
     },
     {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
+      "id": "greve",
+      "nom": "les grèves",
       "score": 2,
       "titres": [
         {
-          "titre": "Mouvement lycéen : « Comment faire confiance à la police après ça ? », témoignages d’une génération gardée à vue",
-          "url": "https://www.humanite.fr/societe/etudiants/mouvement-lyceen-comment-faire-confiance-a-la-police-apres-ca-temoignages-dune-generation-gardee-a-vue",
-          "source": "L'Humanité",
-          "date": "2026-12-02"
+          "titre": "Trois bonnes raisons d’augmenter le Smic",
+          "url": "https://www.politis.fr/api/proxy/?articleID=528750",
+          "source": "Politis",
+          "date": "2026-11-30"
         },
         {
-          "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
-          "url": "https://reporterre.net/L-ecole-est-l-organe-de-reproduction-d-une-societe-mort-nee-ce-pionnier-de-l-ecologie",
-          "source": "Reporterre",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "\"Il faut attendre les élections\" : les craintes du festival des Trans Musicales de Rennes sur le financement public des prochaines années",
-          "url": "https://www.franceinfo.fr/culture/musique/trans-musicales/il-faut-attendre-les-elections-les-craintes-du-festival-des-trans-musicales-de-rennes-sur-le-financement-public-des-prochaines-annees_8310666.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
-          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
-          "source": "Reporterre",
-          "date": "2026-12-02"
+          "titre": "Avant la grève du 1er décembre, le patronat refuse toujours d'augmenter les salaires",
+          "url": "https://basta.media/Avant-greve-du-1er-decembre-patronat-refuse-toujours-augmenter-salaires",
+          "source": "Basta!",
+          "date": "2026-11-27"
         }
       ]
     }

@@ -1,48 +1,23 @@
 {
-  "maj": "2026-12-04",
-  "titresLus": 140,
+  "maj": "2026-12-05",
+  "titresLus": 135,
   "themes": [
-    {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 8,
-      "titres": [
-        {
-          "titre": "\"Elle le trouve glacial\" : l'agriculteur dont la ferme a été fouillée dans le cadre de l'affaire Marion Wagon, avait croisé la route d'une autre disparue",
-          "url": "https://www.franceinfo.fr/faits-divers/elle-le-trouve-glacial-l-agriculteur-dont-la-ferme-a-ete-fouillee-dans-le-cadre-de-l-affaire-marion-wagon-avait-croise-la-route-d-une-autre-disparue_8313312.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-03"
-        },
-        {
-          "titre": "Empreinte 2050 : le plan du PCF pour transformer le climat et la société",
-          "url": "https://www.humanite.fr/environnement/amar-bellal/empreinte-2050-le-plan-du-pcf-pour-transformer-le-climat-et-la-societe",
-          "source": "L'Humanité",
-          "date": "2026-12-03"
-        },
-        {
-          "titre": "Les Pays-Bas hier, le Danemark aujourd’hui : l’inquiétant élargissement du parapluie nucléaire français",
-          "url": "https://www.humanite.fr/monde/armes-nucleaires/les-pays-bas-hier-le-danemark-aujourdhui-linquietant-elargissement-du-parapluie-nucleaire-francais",
-          "source": "L'Humanité",
-          "date": "2026-12-03"
-        }
-      ]
-    },
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 7,
+      "score": 5,
       "titres": [
         {
-          "titre": "Jordan Bardella envisage de déposer plainte \"pour des agressions physiques, des violences\" après le blocage de son convoi en Guadeloupe",
-          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-04"
+          "titre": "C’est quoi la fête d’Atreju de Giorgia Meloni, où se rend Marine Le Pen pour rencontrer « l’internationale noire » ?",
+          "url": "https://www.humanite.fr/monde/extreme-droite/cest-quoi-la-fete-datreju-de-giorgia-meloni-ou-se-rend-marine-le-pen-pour-rencontrer-linternationale-noire",
+          "source": "L'Humanité",
+          "date": "2026-12-05"
         },
         {
-          "titre": "REPORTAGE. \"On voudrait un changement radical\" : en Guadeloupe, Jordan Bardella accueilli par les militants RN au premier jour d'une discrète visite",
-          "url": "https://www.franceinfo.fr/politique/jordan-bardella/on-voudrait-un-changement-radical-en-guadeloupe-jordan-bardella-accueilli-par-les-militants-rn-mais-chahute-par-des-opposants_8312475.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
           "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
@@ -53,27 +28,77 @@
       ]
     },
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
+      "id": "police",
+      "nom": "la répression policière",
       "score": 4,
       "titres": [
         {
-          "titre": "Présidentielle 2027 : pourquoi le scénario pour la gauche est loin d’être écrit",
-          "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-pourquoi-le-scenario-pour-la-gauche-est-loin-detre-ecrit",
+          "titre": "40 ans après Malik Oussekine : le grand retour en arrière de la doctrine du « maintien de l’ordre »",
+          "url": "https://www.humanite.fr/societe/malik-oussekine/40-ans-apres-malik-oussekine-le-grand-retour-en-arriere-de-la-doctrine-du-maintien-de-lordre",
           "source": "L'Humanité",
-          "date": "2026-12-03"
+          "date": "2026-12-05"
         },
         {
-          "titre": "Denis Öztorun, porte-parole de Fabien Roussel : « Il y a une urgence vitale à ce que la gauche remporte cette présidentielle »",
-          "url": "https://www.humanite.fr/politique/denis-oztorun/denis-oztorun-porte-parole-de-fabien-roussel-il-y-a-une-urgence-vitale-a-ce-que-la-gauche-remporte-cette-presidentielle",
+          "titre": "40 ans après la mort de Malik Oussekine, le grand retour en arrière de la doctrine du « maintien de l’ordre »",
+          "url": "https://www.humanite.fr/societe/gilets-jaunes/40-ans-apres-la-mort-de-malik-oussekine-le-grand-retour-en-arriere-de-la-doctrine-du-maintien-de-lordre",
           "source": "L'Humanité",
-          "date": "2026-12-03"
+          "date": "2026-12-05"
         },
         {
-          "titre": "Élections professionnelles : 5,8 millions de fonctionnaires appelés aux urnes pour défendre leurs droits",
-          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-professionnelles-58-millions-de-fonctionnaires-appeles-aux-urnes-pour-defendre-leurs-droits",
+          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
+          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
+          "source": "Basta!",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 4,
+      "titres": [
+        {
+          "titre": "« Hors de prix et déconnectée de la réalité » : les débuts calamiteux de l'autoroute A69",
+          "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69",
+          "source": "Reporterre",
+          "date": "2026-12-05"
+        },
+        {
+          "titre": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
+          "url": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
+          "source": "Reporterre",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
+          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
+          "source": "Reporterre",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Discord : des lycéennes découvrent des images d’elles nues sur un groupe pornographique",
+          "url": "https://www.humanite.fr/societe/cybercriminalite/discord-des-lyceennes-decouvrent-des-images-delles-nues-sur-un-groupe-pornographique",
           "source": "L'Humanité",
-          "date": "2026-12-03"
+          "date": "2026-12-05"
+        },
+        {
+          "titre": "Le mouvement lycéen repolitise la salle des profs",
+          "url": "https://www.politis.fr/api/proxy/?articleID=532245",
+          "source": "Politis",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
+          "url": "https://reporterre.net/Revolte-lyceenne-ce-penseur-de-l-ecologie-avait-tout-anticipe",
+          "source": "Reporterre",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -83,54 +108,54 @@
       "score": 2,
       "titres": [
         {
+          "titre": "Pour les étrangers enfermés au local de rétention administrative de Nanterre, l’accès aux droits reste un mirage",
+          "url": "https://www.politis.fr/api/proxy/?articleID=534618",
+          "source": "Politis",
+          "date": "2026-12-04"
+        },
+        {
           "titre": "7 décembre : Politis à la réunion publique sur la rétention administrative des personnes étrangères",
           "url": "https://www.politis.fr/api/proxy/?articleID=533607",
           "source": "Politis",
           "date": "2026-12-02"
-        },
-        {
-          "titre": "Reporters sans frontières demande la suspension de CNews",
-          "url": "https://basta.media/Reporters-sans-frontieres-RSF-demande-suspension-Cnews-pour-un-mois",
-          "source": "Basta!",
-          "date": "2026-11-27"
         }
       ]
     },
     {
-      "id": "feminisme",
-      "nom": "les violences faites aux femmes",
+      "id": "pouvoir",
+      "nom": "le jeu politique",
       "score": 2,
       "titres": [
         {
-          "titre": "Trans Musicales de Rennes : des victimes témoignent de violences sexuelles dans un groupe de musique bretonne",
-          "url": "https://basta.media/Trans-Musicales-de-Rennes-des-victimes-temoignent-de-violences-sexuelles-dans-groupe-de-musique-bretonne-bagad",
-          "source": "Basta!",
+          "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
+          "url": "https://www.politis.fr/api/proxy/?articleID=534024",
+          "source": "Politis",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
+          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
+          "source": "Reporterre",
           "date": "2026-12-02"
-        },
-        {
-          "titre": "Manifestation du 28 novembre : derrière le vernis féministe de Némesis, le racisme décomplexé",
-          "url": "https://www.politis.fr/api/proxy/?articleID=531348",
-          "source": "Politis",
-          "date": "2026-11-27"
         }
       ]
     },
     {
-      "id": "greve",
-      "nom": "les grèves",
+      "id": "vie-chere",
+      "nom": "la vie chère",
       "score": 2,
       "titres": [
         {
-          "titre": "Trois bonnes raisons d’augmenter le Smic",
-          "url": "https://www.politis.fr/api/proxy/?articleID=528750",
-          "source": "Politis",
-          "date": "2026-11-30"
+          "titre": "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
+          "url": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-05"
         },
         {
-          "titre": "Avant la grève du 1er décembre, le patronat refuse toujours d'augmenter les salaires",
-          "url": "https://basta.media/Avant-greve-du-1er-decembre-patronat-refuse-toujours-augmenter-salaires",
-          "source": "Basta!",
-          "date": "2026-11-27"
+          "titre": "Prisons : un loyer à 5 euros par jour ?",
+          "url": "https://www.politis.fr/api/proxy/?articleID=532586",
+          "source": "Politis",
+          "date": "2026-12-01"
         }
       ]
     }

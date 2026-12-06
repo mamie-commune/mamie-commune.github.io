@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-05",
-  "titresLus": 135,
+  "maj": "2026-12-06",
+  "titresLus": 134,
   "themes": [
     {
       "id": "extreme-droite",
@@ -8,47 +8,22 @@
       "score": 5,
       "titres": [
         {
-          "titre": "C’est quoi la fête d’Atreju de Giorgia Meloni, où se rend Marine Le Pen pour rencontrer « l’internationale noire » ?",
-          "url": "https://www.humanite.fr/monde/extreme-droite/cest-quoi-la-fete-datreju-de-giorgia-meloni-ou-se-rend-marine-le-pen-pour-rencontrer-linternationale-noire",
+          "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon veut faire le match avec l’extrême droite libertarienne",
+          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-au-havre-jean-luc-melenchon-veut-faire-le-match-avec-lextreme-droite-libertarienne",
           "source": "L'Humanité",
           "date": "2026-12-05"
         },
         {
-          "titre": "Jordan Bardella bloqué par des manifestants en Guadeloupe",
-          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-04"
+          "titre": "C’est quoi la fête d’Atreju de Giorgia Meloni, où se rend Marine Le Pen pour rencontrer l’internationale réactionnaire ?",
+          "url": "https://www.humanite.fr/monde/extreme-droite/cest-quoi-la-fete-datreju-de-giorgia-meloni-ou-se-rend-marine-le-pen-pour-rencontrer-linternationale-noire",
+          "source": "L'Humanité",
+          "date": "2026-12-05"
         },
         {
           "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
           "url": "https://www.politis.fr/api/proxy/?articleID=533004",
           "source": "Politis",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "police",
-      "nom": "la répression policière",
-      "score": 4,
-      "titres": [
-        {
-          "titre": "40 ans après Malik Oussekine : le grand retour en arrière de la doctrine du « maintien de l’ordre »",
-          "url": "https://www.humanite.fr/societe/malik-oussekine/40-ans-apres-malik-oussekine-le-grand-retour-en-arriere-de-la-doctrine-du-maintien-de-lordre",
-          "source": "L'Humanité",
-          "date": "2026-12-05"
-        },
-        {
-          "titre": "40 ans après la mort de Malik Oussekine, le grand retour en arrière de la doctrine du « maintien de l’ordre »",
-          "url": "https://www.humanite.fr/societe/gilets-jaunes/40-ans-apres-la-mort-de-malik-oussekine-le-grand-retour-en-arriere-de-la-doctrine-du-maintien-de-lordre",
-          "source": "L'Humanité",
-          "date": "2026-12-05"
-        },
-        {
-          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
-          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
-          "source": "Basta!",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -83,10 +58,10 @@
       "score": 3,
       "titres": [
         {
-          "titre": "Discord : des lycéennes découvrent des images d’elles nues sur un groupe pornographique",
-          "url": "https://www.humanite.fr/societe/cybercriminalite/discord-des-lyceennes-decouvrent-des-images-delles-nues-sur-un-groupe-pornographique",
-          "source": "L'Humanité",
-          "date": "2026-12-05"
+          "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
+          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-06"
         },
         {
           "titre": "Le mouvement lycéen repolitise la salle des profs",
@@ -99,6 +74,56 @@
           "url": "https://reporterre.net/Revolte-lyceenne-ce-penseur-de-l-ecologie-avait-tout-anticipe",
           "source": "Reporterre",
           "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "nom": "la répression policière",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
+          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-06"
+        },
+        {
+          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
+          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
+          "source": "Basta!",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
+          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
+          "source": "Basta!",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon veut faire le match avec l’extrême droite libertarienne",
+          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-au-havre-jean-luc-melenchon-veut-faire-le-match-avec-lextreme-droite-libertarienne",
+          "source": "L'Humanité",
+          "date": "2026-12-05"
+        },
+        {
+          "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
+          "url": "https://www.politis.fr/api/proxy/?articleID=534024",
+          "source": "Politis",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
+          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
+          "source": "Reporterre",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -122,40 +147,21 @@
       ]
     },
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
+      "id": "greve",
+      "nom": "les grèves",
       "score": 2,
       "titres": [
         {
-          "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
-          "url": "https://www.politis.fr/api/proxy/?articleID=534024",
-          "source": "Politis",
-          "date": "2026-12-04"
-        },
-        {
-          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
-          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
-          "source": "Reporterre",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "vie-chere",
-      "nom": "la vie chère",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
-          "url": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Le syndicat mixte Gironde numérique visé par une cyberattaque, les pirates revendiquent le vol de plus de 200 000 fichiers",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-mixte-gironde-numerique-vise-par-une-cyberattaque-les-pirates-revendiquent-le-vol-de-plus-de-200-000-fichiers_8315394.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
           "date": "2026-12-05"
         },
         {
-          "titre": "Prisons : un loyer à 5 euros par jour ?",
-          "url": "https://www.politis.fr/api/proxy/?articleID=532586",
+          "titre": "Trois bonnes raisons d’augmenter le Smic",
+          "url": "https://www.politis.fr/api/proxy/?articleID=528750",
           "source": "Politis",
-          "date": "2026-12-01"
+          "date": "2026-11-30"
         }
       ]
     }

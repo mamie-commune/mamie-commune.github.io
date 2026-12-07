@@ -1,23 +1,73 @@
 {
-  "maj": "2026-12-06",
-  "titresLus": 134,
+  "maj": "2026-12-07",
+  "titresLus": 135,
   "themes": [
     {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 7,
+      "titres": [
+        {
+          "titre": "Une centaine de militants se sont introduits sur un site Seveso seuil haut à Aigues-Vives, pour protester contre l'utilisation de pesticides",
+          "url": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/une-centaine-de-militants-se-sont-introduits-sur-un-site-seveso-seuil-haut-a-aigues-vives-pour-protester-contre-l-utilisation-de-pesticides_8318136.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "Une usine de pesticides mise à l'arrêt par 200 militants dans le Gard",
+          "url": "https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard",
+          "source": "Reporterre",
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "En Andalousie, l’extrême droite de Vox veut saborder les politiques environnementales et climatiques",
+          "url": "https://www.humanite.fr/environnement/andalousie/en-andalousie-lextreme-droite-de-vox-veut-saborder-les-politiques-environnementales-et-climatiques",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
       "score": 5,
       "titres": [
         {
-          "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon veut faire le match avec l’extrême droite libertarienne",
-          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-au-havre-jean-luc-melenchon-veut-faire-le-match-avec-lextreme-droite-libertarienne",
+          "titre": "Présidentielle 2027 : Le Pen et Mélenchon en tête des intentions de vote, la santé et le pouvoir d’achat au premier plan",
+          "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-le-pen-et-melenchon-en-tete-des-intentions-de-vote-la-sante-et-le-pouvoir-dachat-au-premier-plan",
           "source": "L'Humanité",
-          "date": "2026-12-05"
+          "date": "2026-12-07"
         },
         {
-          "titre": "C’est quoi la fête d’Atreju de Giorgia Meloni, où se rend Marine Le Pen pour rencontrer l’internationale réactionnaire ?",
-          "url": "https://www.humanite.fr/monde/extreme-droite/cest-quoi-la-fete-datreju-de-giorgia-meloni-ou-se-rend-marine-le-pen-pour-rencontrer-linternationale-noire",
+          "titre": "Présidentielle 2027 : huit candidats passent leur grand oral devant la presse",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-huit-candidats-passent-leur-grand-oral-devant-la-presse",
           "source": "L'Humanité",
-          "date": "2026-12-05"
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "Présidentielle 2027 : qui s’engage pour en finir avec le Sida ?",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-qui-sengage-pour-en-finir-avec-le-sida",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
+      "score": 4,
+      "titres": [
+        {
+          "titre": "Présidentielle 2027 : Le Pen et Mélenchon en tête des intentions de vote, la santé et le pouvoir d’achat au premier plan",
+          "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-le-pen-et-melenchon-en-tete-des-intentions-de-vote-la-sante-et-le-pouvoir-dachat-au-premier-plan",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "En Andalousie, l’extrême droite de Vox veut saborder les politiques environnementales et climatiques",
+          "url": "https://www.humanite.fr/environnement/andalousie/en-andalousie-lextreme-droite-de-vox-veut-saborder-les-politiques-environnementales-et-climatiques",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
         },
         {
           "titre": "Maylis Adhémar : « Ce que j’avais été correspondait aux critères du fascisme »",
@@ -28,40 +78,15 @@
       ]
     },
     {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 4,
-      "titres": [
-        {
-          "titre": "« Hors de prix et déconnectée de la réalité » : les débuts calamiteux de l'autoroute A69",
-          "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69",
-          "source": "Reporterre",
-          "date": "2026-12-05"
-        },
-        {
-          "titre": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
-          "url": "https://reporterre.net/Feu-vert-pour-le-nucleaire-Macron-avait-pris-sa-decision-avant-meme-que-les-scenarios-de",
-          "source": "Reporterre",
-          "date": "2026-12-02"
-        },
-        {
-          "titre": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
-          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment",
-          "source": "Reporterre",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
       "score": 3,
       "titres": [
         {
-          "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-06"
+          "titre": "Augmentation inédite du nombre de boursiers, réforme de Parcoursup… Ce qu’il faut retenir des annonces de Sébastien Lecornu aux lycéens et étudiants",
+          "url": "https://www.humanite.fr/societe/lycees/augmentation-inedite-du-nombre-de-boursiers-reforme-de-parcoursup-ce-quil-faut-retenir-des-annonces-de-sebastien-lecornu-aux-lyceens-et-etudiants",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
         },
         {
           "titre": "Le mouvement lycéen repolitise la salle des profs",
@@ -78,52 +103,27 @@
       ]
     },
     {
-      "id": "police",
-      "nom": "la répression policière",
+      "id": "vie-chere",
+      "nom": "la vie chère",
       "score": 3,
       "titres": [
         {
-          "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-06"
-        },
-        {
-          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
-          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
-          "source": "Basta!",
-          "date": "2026-12-04"
-        },
-        {
-          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
-          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
-          "source": "Basta!",
-          "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon veut faire le match avec l’extrême droite libertarienne",
-          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-au-havre-jean-luc-melenchon-veut-faire-le-match-avec-lextreme-droite-libertarienne",
-          "source": "L'Humanité",
-          "date": "2026-12-05"
-        },
-        {
-          "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
-          "url": "https://www.politis.fr/api/proxy/?articleID=534024",
-          "source": "Politis",
-          "date": "2026-12-04"
-        },
-        {
-          "titre": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
-          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle",
+          "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
+          "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
           "source": "Reporterre",
-          "date": "2026-12-02"
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "Présidentielle 2027 : Le Pen et Mélenchon en tête des intentions de vote, la santé et le pouvoir d’achat au premier plan",
+          "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-le-pen-et-melenchon-en-tete-des-intentions-de-vote-la-sante-et-le-pouvoir-dachat-au-premier-plan",
+          "source": "L'Humanité",
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "Prisons : un loyer à 5 euros par jour ?",
+          "url": "https://www.politis.fr/api/proxy/?articleID=532586",
+          "source": "Politis",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -147,21 +147,21 @@
       ]
     },
     {
-      "id": "greve",
-      "nom": "les grèves",
+      "id": "police",
+      "nom": "la répression policière",
       "score": 2,
       "titres": [
         {
-          "titre": "Le syndicat mixte Gironde numérique visé par une cyberattaque, les pirates revendiquent le vol de plus de 200 000 fichiers",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-mixte-gironde-numerique-vise-par-une-cyberattaque-les-pirates-revendiquent-le-vol-de-plus-de-200-000-fichiers_8315394.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-05"
+          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
+          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
+          "source": "Basta!",
+          "date": "2026-12-04"
         },
         {
-          "titre": "Trois bonnes raisons d’augmenter le Smic",
-          "url": "https://www.politis.fr/api/proxy/?articleID=528750",
-          "source": "Politis",
-          "date": "2026-11-30"
+          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
+          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
+          "source": "Basta!",
+          "date": "2026-12-04"
         }
       ]
     }

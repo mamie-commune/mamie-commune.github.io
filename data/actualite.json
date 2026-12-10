@@ -1,37 +1,18 @@
 {
-  "maj": "2026-12-09",
-  "titresLus": 136,
+  "maj": "2026-12-10",
+  "titresLus": 135,
   "themes": [
-    {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
-      "score": 7,
-      "titres": [
-        {
-          "titre": "A Niort, un lycéen visé par une enquête pour apologie du terrorisme",
-          "url": "https://www.franceinfo.fr/faits-divers/a-niort-un-lyceen-vise-par-une-enquete-pour-apologie-du-terrorisme_8322048.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
-          "url": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
-          "source": "Basta!",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement, la politique de l’escalade autoritaire continue",
-          "url": "https://www.humanite.fr/politique/lycees/mouvement-lyceen-1-000-eleves-exclus-definitivement-la-politique-de-lescalade-autoritaire-continue",
-          "source": "L'Humanité",
-          "date": "2026-12-09"
-        }
-      ]
-    },
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 7,
+      "score": 8,
       "titres": [
+        {
+          "titre": "« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! »",
+          "url": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
+          "source": "Reporterre",
+          "date": "2026-12-10"
+        },
         {
           "titre": "« C'est l'endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon",
           "url": "https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant",
@@ -43,137 +24,138 @@
           "url": "https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais",
           "source": "Reporterre",
           "date": "2026-12-09"
-        },
-        {
-          "titre": "Bruxelles donne un premier feu vert au programme de relance du nucléaire français",
-          "url": "https://reporterre.net/Bruxelles-donne-un-premier-feu-vert-au-programme-de-relance-du-nucleaire-francais",
-          "source": "Reporterre",
-          "date": "2026-12-08"
         }
       ]
     },
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 4,
+      "score": 7,
       "titres": [
         {
-          "titre": "Le Pen-Meloni-Abascal : la haine en commun",
-          "url": "https://www.politis.fr/api/proxy/?articleID=536298",
-          "source": "Politis",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "Affaire Quentin Deranque : ce que révèlent les textos échangés entre Némésis et les néonazis d’Audace Lyon",
-          "url": "https://www.humanite.fr/societe/antifascisme/affaire-quentin-deranque-ce-que-revelent-les-textos-echanges-entre-nemesis-et-les-neonazis-daudace-lyon",
-          "source": "L'Humanité",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "« Des préfets travaillent avec l’extrême droite » : le RN teste les limites de l’État de droit à coups de crèches de Noël dans les mairies",
-          "url": "https://www.humanite.fr/politique/creches-de-noel/des-prefets-travaillent-avec-lextreme-droite-le-rn-teste-les-limites-de-letat-de-droit-a-coups-de-creches-de-noel-dans-les-mairies",
-          "source": "L'Humanité",
-          "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "id": "greve",
-      "nom": "les grèves",
-      "score": 4,
-      "titres": [
-        {
-          "titre": "Le tribunal judiciaire de Fontainebleau émet un mandat d'arrêt contre un gynécologue retraité condamné pour agressions sexuelles",
-          "url": "https://www.franceinfo.fr/faits-divers/le-tribunal-judiciaire-de-fontainebleau-emet-un-mandat-d-arret-contre-un-gynecologue-retraite-condamne-pour-agressions-sexuelles_8321610.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Cinq militants d'ultradroite en garde à vue après les violences du 24 octobre à Rouen",
+          "url": "https://www.franceinfo.fr/faits-divers/cinq-militants-d-ultradroite-en-garde-a-vue-apres-les-violences-du-24-octobre-a-rouen_8322891.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         {
-          "titre": "Licenciements : Spotify annonce une saignée de 400 emplois au nom de l’IA",
-          "url": "https://www.humanite.fr/social-et-economie/intelligence-artificielle/licenciements-spotify-annonce-une-saignee-de-400-emplois-au-nom-de-lia",
-          "source": "L'Humanité",
-          "date": "2026-12-09"
+          "titre": "Comment l’extrême droite instrumentalise la liberté d’expression",
+          "url": "https://www.politis.fr/api/proxy/?articleID=535945",
+          "source": "Politis",
+          "date": "2026-12-10"
         },
         {
-          "titre": "Réforme des retraites : la Cour de cassation annule la condamnation du cégétiste Christophe Garcia",
-          "url": "https://www.humanite.fr/social-et-economie/reforme-des-retraites/reforme-des-retraites-la-cour-de-cassation-annule-la-condamnation-du-cegetiste-christophe-garcia",
+          "titre": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
+          "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
           "source": "L'Humanité",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         }
       ]
     },
     {
-      "id": "exil",
-      "nom": "l'exil et les frontières",
-      "score": 3,
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 5,
       "titres": [
         {
-          "titre": "Des propriétaires anti-immigration et opposés à la redistribution des richesses : l’électorat de David Lisnard décortiqué par la Fondation Jean-Jaurès",
-          "url": "https://www.humanite.fr/politique/david-lisnard/des-proprietaires-anti-immigration-et-opposes-a-la-redistribution-des-richesses-lelectorat-de-david-lisnard-decortique-par-la-fondation-jean-jaures",
-          "source": "L'Humanité",
+          "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
+          "url": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
+          "source": "Basta!",
           "date": "2026-12-09"
         },
         {
-          "titre": "Pour les étrangers enfermés au local de rétention administrative de Nanterre, l’accès aux droits reste un mirage",
-          "url": "https://www.politis.fr/api/proxy/?articleID=534618",
-          "source": "Politis",
-          "date": "2026-12-04"
-        },
-        {
-          "titre": "7 décembre : Politis à la réunion publique sur la rétention administrative des personnes étrangères",
-          "url": "https://www.politis.fr/api/proxy/?articleID=533607",
-          "source": "Politis",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "police",
-      "nom": "la répression policière",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "L’Arcom exige le respect des journalistes pour la forme mais nie les violences policières qu’ils subissent en manifestation",
-          "url": "https://www.humanite.fr/medias/arcom/larcom-exige-le-respect-des-journalistes-pour-la-forme-mais-nie-les-violences-policieres-quils-subissent-en-manifestation",
-          "source": "L'Humanité",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
-          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
+          "titre": "« Le gouvernement a reculé » : que valent les 5 conquêtes du mouvement lycéen et étudiant ?",
+          "url": "https://basta.media/Le-gouvernement-a-recule-les-5-conquetes-du-mouvement-lyceen-et-etudiant",
           "source": "Basta!",
-          "date": "2026-12-04"
+          "date": "2026-12-08"
         },
         {
-          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
-          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
-          "source": "Basta!",
-          "date": "2026-12-04"
+          "titre": "Le gouvernement tente d’apaiser la colère lycéenne et étudiante (et la réprime)",
+          "url": "https://www.politis.fr/api/proxy/?articleID=536399",
+          "source": "Politis",
+          "date": "2026-12-08"
         }
       ]
     },
     {
       "id": "pouvoir",
       "nom": "le jeu politique",
-      "score": 3,
+      "score": 5,
       "titres": [
         {
-          "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-09"
-        },
-        {
-          "titre": "Présidentielle 2027 : dans « Le Grand continent », Marine le Pen peine à tenir le rôle de la grande démocrate",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-dans-le-grand-continent-marine-le-pen-peine-a-tenir-le-role-de-la-grande-democrate",
+          "titre": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
+          "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
           "source": "L'Humanité",
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         {
-          "titre": "Derrière les élections professionnelles dans la police, la bataille pour les voix",
-          "url": "https://www.politis.fr/api/proxy/?articleID=534024",
-          "source": "Politis",
+          "titre": "« ChatGPT ! Dis-moi pour qui je dois voter en 2027 ? » : comment les Français utilisent l’IA pour la présidentielle",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/chatgpt-dis-moi-pour-qui-je-dois-voter-en-2027-comment-les-francais-utilisent-lia-pour-la-presidentielle",
+          "source": "L'Humanité",
+          "date": "2026-12-10"
+        },
+        {
+          "titre": "Présidentielle 2027 : le RN et sa politique xénophobe contre le droit au logement",
+          "url": "https://www.humanite.fr/en-debat/climat/presidentielle-2027-le-rn-et-sa-politique-xenophobe-contre-le-droit-au-logement",
+          "source": "L'Humanité",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "greve",
+      "nom": "les grèves",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Bras-de-fer chez Lactalis : trois grévistes condamnés, douze salariés convoqués",
+          "url": "https://www.humanite.fr/social-et-economie/lactalis/bras-de-fer-chez-lactalis-trois-grevistes-condamnes-douze-salaries-convoques",
+          "source": "L'Humanité",
+          "date": "2026-12-10"
+        },
+        {
+          "titre": "IA dans les centres d'appels : une intersyndicale demande le droit d'avoir un humain au bout du fil",
+          "url": "https://basta.media/IA-intelligence-artificielle-centres-d-appels-une-intersyndicale-demande-le-droit-d-avoir-un-humain-au-bout-du-fil",
+          "source": "Basta!",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "nom": "la répression policière",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
+          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
+          "source": "Basta!",
           "date": "2026-12-04"
+        },
+        {
+          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
+          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
+          "source": "Basta!",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "vie-chere",
+      "nom": "la vie chère",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
+          "url": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
+          "source": "Reporterre",
+          "date": "2026-12-10"
+        },
+        {
+          "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
+          "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
+          "source": "Reporterre",
+          "date": "2026-12-07"
         }
       ]
     }

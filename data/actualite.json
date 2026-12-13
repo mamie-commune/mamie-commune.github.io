@@ -1,61 +1,86 @@
 {
-  "maj": "2026-12-10",
-  "titresLus": 135,
+  "maj": "2026-12-13",
+  "titresLus": 132,
   "themes": [
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 8,
+      "score": 10,
       "titres": [
         {
-          "titre": "« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! »",
-          "url": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
+          "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
+          "url": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
           "source": "Reporterre",
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "titre": "« C'est l'endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon",
-          "url": "https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant",
+          "titre": "Comment un militant écologiste s'est retrouvé cible d'une expédition punitive par des agriculteurs probassines",
+          "url": "https://reporterre.net/Mort-ou-vif-quatre-agriculteurs-probassines-juges-apres-le-saccage-du-domicile-d-un-ecologiste",
           "source": "Reporterre",
-          "date": "2026-12-09"
+          "date": "2026-12-11"
         },
         {
-          "titre": "« J'ai déjà perdu 60 000 euros » : El Niño met des milliers d'agriculteurs martiniquais sous pression",
-          "url": "https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais",
-          "source": "Reporterre",
-          "date": "2026-12-09"
+          "titre": "Impact des data centers sur le climat : l'IA devient l'un des plus gros pollueurs",
+          "url": "https://basta.media/impact-data-centers-climat-IA-devient-l-un-des-plus-gros-pollueurs",
+          "source": "Basta!",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 7,
+      "titres": [
+        {
+          "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "Présidentielle 2027 : à Lyon, David Lisnard lance sa campagne libérale et autoritaire à droite toute",
+          "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-a-lyon-david-lisnard-lance-une-campagne-aux-contours-encore-flous-mais-a-droite-toute",
+          "source": "L'Humanité",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "Présidentielle 2027 : les communistes maintiennent leur stratégie et renforcent le programme",
+          "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-les-communistes-maintiennent-leur-strategie-et-renforce-le-programme",
+          "source": "L'Humanité",
+          "date": "2026-12-13"
         }
       ]
     },
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 7,
+      "score": 5,
       "titres": [
         {
-          "titre": "Cinq militants d'ultradroite en garde à vue après les violences du 24 octobre à Rouen",
-          "url": "https://www.franceinfo.fr/faits-divers/cinq-militants-d-ultradroite-en-garde-a-vue-apres-les-violences-du-24-octobre-a-rouen_8322891.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-10"
-        },
-        {
-          "titre": "Comment l’extrême droite instrumentalise la liberté d’expression",
-          "url": "https://www.politis.fr/api/proxy/?articleID=535945",
-          "source": "Politis",
-          "date": "2026-12-10"
-        },
-        {
-          "titre": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
-          "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
+          "titre": "À Berlin, les gauches européennes se coordonnent pour construire la riposte à l’extrême droite",
+          "url": "https://www.humanite.fr/monde/allemagne/a-berlin-les-gauches-europeennes-se-coordonnent-pour-construire-la-riposte-a-lextreme-droite",
           "source": "L'Humanité",
-          "date": "2026-12-10"
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "Présidentielle 2027 : à Mayotte, Marine Le Pen s’embrouille sur l’interdiction du port du voile",
+          "url": "https://www.humanite.fr/politique/marine-le-pen/presidentielle-2027-a-mayotte-marine-le-pen-sembrouille-sur-linterdiction-du-port-du-voile",
+          "source": "L'Humanité",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "À l'extrême droite, la tentation des fossiles « made in France »",
+          "url": "https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France",
+          "source": "Reporterre",
+          "date": "2026-12-11"
         }
       ]
     },
     {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
-      "score": 5,
+      "score": 4,
       "titres": [
         {
           "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
@@ -78,65 +103,21 @@
       ]
     },
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 5,
-      "titres": [
-        {
-          "titre": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
-          "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
-          "source": "L'Humanité",
-          "date": "2026-12-10"
-        },
-        {
-          "titre": "« ChatGPT ! Dis-moi pour qui je dois voter en 2027 ? » : comment les Français utilisent l’IA pour la présidentielle",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/chatgpt-dis-moi-pour-qui-je-dois-voter-en-2027-comment-les-francais-utilisent-lia-pour-la-presidentielle",
-          "source": "L'Humanité",
-          "date": "2026-12-10"
-        },
-        {
-          "titre": "Présidentielle 2027 : le RN et sa politique xénophobe contre le droit au logement",
-          "url": "https://www.humanite.fr/en-debat/climat/presidentielle-2027-le-rn-et-sa-politique-xenophobe-contre-le-droit-au-logement",
-          "source": "L'Humanité",
-          "date": "2026-12-10"
-        }
-      ]
-    },
-    {
       "id": "greve",
       "nom": "les grèves",
       "score": 2,
       "titres": [
         {
-          "titre": "Bras-de-fer chez Lactalis : trois grévistes condamnés, douze salariés convoqués",
-          "url": "https://www.humanite.fr/social-et-economie/lactalis/bras-de-fer-chez-lactalis-trois-grevistes-condamnes-douze-salaries-convoques",
-          "source": "L'Humanité",
-          "date": "2026-12-10"
+          "titre": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière",
+          "url": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-12"
         },
         {
           "titre": "IA dans les centres d'appels : une intersyndicale demande le droit d'avoir un humain au bout du fil",
           "url": "https://basta.media/IA-intelligence-artificielle-centres-d-appels-une-intersyndicale-demande-le-droit-d-avoir-un-humain-au-bout-du-fil",
           "source": "Basta!",
           "date": "2026-12-07"
-        }
-      ]
-    },
-    {
-      "id": "police",
-      "nom": "la répression policière",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "Maintien de l'ordre : depuis la mort de Malik Oussekine, au moins sept autres personnes tuées lors d'une manifestation",
-          "url": "https://basta.media/Maintien-de-l-ordre-combien-de-morts-en-manifestations-depuis-Malik-Oussekine",
-          "source": "Basta!",
-          "date": "2026-12-04"
-        },
-        {
-          "titre": "« DataPolice illustre une extension de la répression » : retour sur notre grande soirée de lancement à la Bellevilloise",
-          "url": "https://basta.media/Datapolice-illustre-extension-repression-visualiser-50-ans-interventions-policieres-soiree-lancement-images-Assa-Traore-Fatou-Dieng",
-          "source": "Basta!",
-          "date": "2026-12-04"
         }
       ]
     },

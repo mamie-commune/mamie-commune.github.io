@@ -1,54 +1,29 @@
 {
-  "maj": "2026-12-13",
-  "titresLus": 132,
+  "maj": "2026-12-14",
+  "titresLus": 135,
   "themes": [
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 10,
+      "score": 15,
       "titres": [
         {
-          "titre": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
-          "url": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
-          "source": "Reporterre",
-          "date": "2026-12-11"
-        },
-        {
-          "titre": "Comment un militant écologiste s'est retrouvé cible d'une expédition punitive par des agriculteurs probassines",
-          "url": "https://reporterre.net/Mort-ou-vif-quatre-agriculteurs-probassines-juges-apres-le-saccage-du-domicile-d-un-ecologiste",
-          "source": "Reporterre",
-          "date": "2026-12-11"
-        },
-        {
-          "titre": "Impact des data centers sur le climat : l'IA devient l'un des plus gros pollueurs",
-          "url": "https://basta.media/impact-data-centers-climat-IA-devient-l-un-des-plus-gros-pollueurs",
-          "source": "Basta!",
-          "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 7,
-      "titres": [
-        {
-          "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
-          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Autoroutes : les dessous du bras de fer Etat/Vinci : les Informés du lundi 14 décembre 2026",
+          "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/autoroutes-les-dessous-du-bras-de-fer-etat-vinci-les-informes-du-lundi-14-decembre-2026_8306301.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
-          "titre": "Présidentielle 2027 : à Lyon, David Lisnard lance sa campagne libérale et autoritaire à droite toute",
-          "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-a-lyon-david-lisnard-lance-une-campagne-aux-contours-encore-flous-mais-a-droite-toute",
-          "source": "L'Humanité",
-          "date": "2026-12-13"
+          "titre": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
+          "url": "https://reporterre.net/15-ans-de-dissimulation-une-etude-revele-les-dangers-d-un-pesticide-pour-le-developpement",
+          "source": "Reporterre",
+          "date": "2026-12-14"
         },
         {
-          "titre": "Présidentielle 2027 : les communistes maintiennent leur stratégie et renforcent le programme",
-          "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-les-communistes-maintiennent-leur-strategie-et-renforce-le-programme",
-          "source": "L'Humanité",
-          "date": "2026-12-13"
+          "titre": "Ces pesticides sont dans 99 % des urines d'enfants : les pyréthrinoïdes affectent le système nerveux dans l'indifférence de l'Etat",
+          "url": "https://basta.media/Ces-pesticides-sont-dans-99-pourcent-urines-enfants-pyrethrinoides-affectent-systeme-nerveux-indifference-Etat",
+          "source": "Basta!",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -58,15 +33,15 @@
       "score": 5,
       "titres": [
         {
-          "titre": "À Berlin, les gauches européennes se coordonnent pour construire la riposte à l’extrême droite",
-          "url": "https://www.humanite.fr/monde/allemagne/a-berlin-les-gauches-europeennes-se-coordonnent-pour-construire-la-riposte-a-lextreme-droite",
-          "source": "L'Humanité",
-          "date": "2026-12-13"
+          "titre": "Marine Le Pen mise tout sur l'immigration à Mayotte",
+          "url": "https://www.franceinfo.fr/elections/marine-le-pen-mise-tout-sur-l-immigration-a-mayotte_8328819.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-14"
         },
         {
-          "titre": "Présidentielle 2027 : à Mayotte, Marine Le Pen s’embrouille sur l’interdiction du port du voile",
-          "url": "https://www.humanite.fr/politique/marine-le-pen/presidentielle-2027-a-mayotte-marine-le-pen-sembrouille-sur-linterdiction-du-port-du-voile",
-          "source": "L'Humanité",
+          "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage organisé par l'ultradroite interdit par la préfecture",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
           "date": "2026-12-13"
         },
         {
@@ -80,8 +55,14 @@
     {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
-      "score": 4,
+      "score": 5,
       "titres": [
+        {
+          "titre": "L’université de Nanterre annonce l’annulation des partiels en présentiel : une victoire pour les étudiants",
+          "url": "https://www.humanite.fr/societe/enseignement-superieur/luniversite-de-nanterre-annonce-lannulation-des-partiels-en-presentiel-une-victoire-pour-les-etudiants",
+          "source": "L'Humanité",
+          "date": "2026-12-14"
+        },
         {
           "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
           "url": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
@@ -93,50 +74,44 @@
           "url": "https://basta.media/Le-gouvernement-a-recule-les-5-conquetes-du-mouvement-lyceen-et-etudiant",
           "source": "Basta!",
           "date": "2026-12-08"
-        },
-        {
-          "titre": "Le gouvernement tente d’apaiser la colère lycéenne et étudiante (et la réprime)",
-          "url": "https://www.politis.fr/api/proxy/?articleID=536399",
-          "source": "Politis",
-          "date": "2026-12-08"
         }
       ]
     },
     {
-      "id": "greve",
-      "nom": "les grèves",
+      "id": "exil",
+      "nom": "l'exil et les frontières",
       "score": 2,
       "titres": [
         {
-          "titre": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière",
-          "url": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Marine Le Pen mise tout sur l'immigration à Mayotte",
+          "url": "https://www.franceinfo.fr/elections/marine-le-pen-mise-tout-sur-l-immigration-a-mayotte_8328819.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-12"
+          "date": "2026-12-14"
         },
         {
-          "titre": "IA dans les centres d'appels : une intersyndicale demande le droit d'avoir un humain au bout du fil",
-          "url": "https://basta.media/IA-intelligence-artificielle-centres-d-appels-une-intersyndicale-demande-le-droit-d-avoir-un-humain-au-bout-du-fil",
-          "source": "Basta!",
-          "date": "2026-12-07"
+          "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-13"
         }
       ]
     },
     {
-      "id": "vie-chere",
-      "nom": "la vie chère",
+      "id": "pouvoir",
+      "nom": "le jeu politique",
       "score": 2,
       "titres": [
         {
-          "titre": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
-          "url": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
-          "source": "Reporterre",
-          "date": "2026-12-10"
+          "titre": "Présidentielle 2027 : Gabriel Attal acte l’impossibilité d’une primaire de la droite et du centre et maintient sa candidature",
+          "url": "https://www.humanite.fr/politique/gabriel-attal/presidentielle-2027-gabriel-attal-acte-limpossibilite-dune-primaire-de-la-droite-et-du-centre-et-maintient-sa-candidature",
+          "source": "L'Humanité",
+          "date": "2026-12-14"
         },
         {
-          "titre": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
-          "url": "https://reporterre.net/J-en-ai-besoin-en-plein-mouvement-contre-la-vie-chere-ils-cultivent-leurs-legumes-pour",
-          "source": "Reporterre",
-          "date": "2026-12-07"
+          "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-13"
         }
       ]
     }

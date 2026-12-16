@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-16",
-  "titresLus": 125,
+  "titresLus": 126,
   "themes": [
     {
       "id": "terre",
@@ -8,116 +8,66 @@
       "score": 12,
       "titres": [
         {
-          "titre": "Autoroutes : les dessous du bras de fer Etat/Vinci : les Informés du lundi 14 décembre 2026",
-          "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/autoroutes-les-dessous-du-bras-de-fer-etat-vinci-les-informes-du-lundi-14-decembre-2026_8306301.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-15"
-        },
-        {
-          "titre": "Le Sénat adopte le projet de loi de simplification du nucléaire",
-          "url": "https://reporterre.net/Le-Senat-adopte-le-projet-de-loi-de-simplification-du-nucleaire",
+          "titre": "À Bure, après la poubelle nucléaire, un data center !",
+          "url": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
           "source": "Reporterre",
-          "date": "2026-12-15"
+          "date": "2026-12-16"
         },
         {
-          "titre": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
-          "url": "https://reporterre.net/15-ans-de-dissimulation-une-etude-revele-les-dangers-d-un-pesticide-pour-le-developpement",
+          "titre": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
+          "url": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
           "source": "Reporterre",
-          "date": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 5,
-      "titres": [
-        {
-          "titre": "Présidentielle 2027 : vieillissement de la population, retraites, quel est le programme des candidats ?",
-          "url": "https://www.humanite.fr/politique/age-de-depart-a-la-retraite/presidentielle-2027-vieillissement-de-la-population-retraites-quel-est-le-programme-des-candidats",
-          "source": "L'Humanité",
-          "date": "2026-12-15"
+          "date": "2026-12-16"
         },
         {
-          "titre": "Présidentielle 2027 : plus de services publics à gauche et des incitations fiscales à droite… Les propositions des candidats face à la baisse de la natalité",
-          "url": "https://www.humanite.fr/politique/natalite/presidentielle-2027-plus-de-services-publics-a-gauche-et-des-incitations-fiscales-a-droite-les-propositions-des-candidats-face-a-la-baisse-de-la-natalite",
-          "source": "L'Humanité",
-          "date": "2026-12-15"
-        },
-        {
-          "titre": "Présidentielle 2027 : 25 avril ou 2 mai ? La date du second tour toujours en suspens",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-25-avril-ou-2-mai-la-date-du-second-tour-toujours-en-suspens",
-          "source": "L'Humanité",
-          "date": "2026-12-15"
+          "titre": "« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le vin",
+          "url": "https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les",
+          "source": "Reporterre",
+          "date": "2026-12-16"
         }
       ]
     },
     {
       "id": "extreme-droite",
       "nom": "l'extrême droite",
-      "score": 3,
+      "score": 4,
       "titres": [
+        {
+          "titre": "Procès des assistants du RN : premier round pour Marine Le Pen devant la Cour de cassation",
+          "url": "https://www.humanite.fr/politique/proces-du-rn/proces-des-assistants-du-rn-premier-round-pour-marine-le-pen-devant-la-cour-de-cassation",
+          "source": "L'Humanité",
+          "date": "2026-12-16"
+        },
+        {
+          "titre": "Vincent Bouget, maire de Nîmes : « J’ai décidé de ne pas baisser les yeux face à l’extrême droite »",
+          "url": "https://www.humanite.fr/politique/extreme-droite/vincent-bouget-maire-de-nimes-jai-decide-de-ne-pas-baisser-les-yeux-face-a-lextreme-droite",
+          "source": "L'Humanité",
+          "date": "2026-12-16"
+        },
         {
           "titre": "À l'extrême droite, la tentation des fossiles « made in France »",
           "url": "https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France",
           "source": "Reporterre",
           "date": "2026-12-11"
-        },
-        {
-          "titre": "Comment l’extrême droite instrumentalise la liberté d’expression",
-          "url": "https://www.politis.fr/api/proxy/?articleID=535945",
-          "source": "Politis",
-          "date": "2026-12-10"
-        },
-        {
-          "titre": "Le Pen-Meloni-Abascal : la haine en commun",
-          "url": "https://www.politis.fr/api/proxy/?articleID=536298",
-          "source": "Politis",
-          "date": "2026-12-09"
         }
       ]
     },
     {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "INFO FRANCEINFO. Mobilisation des lycéens : deux élèves entendus dans l'enquête sur l'agression d'un policier à Belfort",
-          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/info-franceinfo-mobilisation-des-lyceens-deux-eleves-entendus-dans-l-enquete-sur-l-agression-d-un-policier-a-belfort_8315007.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-15"
-        },
-        {
-          "titre": "À Paris, le tribunal annule l’arrêté de la Préfecture qui interdisait les rassemblements lycéens",
-          "url": "https://www.humanite.fr/societe/libertes-publiques/a-paris-le-tribunal-annule-larrete-de-la-prefecture-qui-interdisait-les-rassemblements-lyceens",
-          "source": "L'Humanité",
-          "date": "2026-12-15"
-        },
-        {
-          "titre": "« J'aurais jamais imaginé qu'on pouvait faire tout ça » : ce que des lycéens et étudiants ont appris grâce au mouvement",
-          "url": "https://basta.media/ce-que-lyceens-et-etudiants-ont-appris-grace-au-mouvement-blocages",
-          "source": "Basta!",
-          "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "id": "greve",
-      "nom": "les grèves",
       "score": 2,
       "titres": [
         {
-          "titre": "Présidentielle 2027 : vieillissement de la population, retraites, quel est le programme des candidats ?",
-          "url": "https://www.humanite.fr/politique/age-de-depart-a-la-retraite/presidentielle-2027-vieillissement-de-la-population-retraites-quel-est-le-programme-des-candidats",
+          "titre": "Mouvement lycéen : l’école n’a pas à finir le travail de la police",
+          "url": "https://www.humanite.fr/en-debat/mouvement-lyceen/mouvement-lyceen-lecole-na-pas-a-finir-le-travail-de-la-police",
           "source": "L'Humanité",
-          "date": "2026-12-15"
+          "date": "2026-12-16"
         },
         {
-          "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
-          "url": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
-          "source": "Basta!",
-          "date": "2026-12-14"
+          "titre": "Cuba : face au « blocus criminel », le PCF fournit 32 panneaux solaires à un hôpital pédiatrique",
+          "url": "https://www.humanite.fr/monde/amerique-latine/cuba-face-au-blocus-criminel-le-pcf-fournit-32-panneaux-solaires-a-un-hopital-pediatrique",
+          "source": "L'Humanité",
+          "date": "2026-12-16"
         }
       ]
     }

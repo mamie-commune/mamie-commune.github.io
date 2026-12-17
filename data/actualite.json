@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-16",
-  "titresLus": 126,
+  "maj": "2026-12-17",
+  "titresLus": 122,
   "themes": [
     {
       "id": "terre",
@@ -8,20 +8,20 @@
       "score": 12,
       "titres": [
         {
-          "titre": "À Bure, après la poubelle nucléaire, un data center !",
-          "url": "https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center",
-          "source": "Reporterre",
-          "date": "2026-12-16"
+          "titre": "Contresens mortel sur l'autoroute A9 : ces automobilistes adeptes de la prise de risque, un phénomène qui inquiète",
+          "url": "https://www.franceinfo.fr/faits-divers/accident/contresens-mortel-sur-l-autoroute-a9-ces-automobilistes-adeptes-de-la-prise-de-risque-un-phenomene-qui-inquiete_8333217.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "Agriculture : entre coupes budgétaires et réchauffement climatique, l’année 2027 risque encore d’appauvrir les producteurs",
+          "url": "https://www.humanite.fr/en-debat/agriculture/agriculture-entre-coupes-budgetaires-et-rechauffement-climatique-lannee-2027-risque-encore-dappauvrir-les-producteurs",
+          "source": "L'Humanité",
+          "date": "2026-12-17"
         },
         {
           "titre": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
           "url": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
-          "source": "Reporterre",
-          "date": "2026-12-16"
-        },
-        {
-          "titre": "« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le vin",
-          "url": "https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les",
           "source": "Reporterre",
           "date": "2026-12-16"
         }
@@ -33,14 +33,14 @@
       "score": 4,
       "titres": [
         {
-          "titre": "Procès des assistants du RN : premier round pour Marine Le Pen devant la Cour de cassation",
-          "url": "https://www.humanite.fr/politique/proces-du-rn/proces-des-assistants-du-rn-premier-round-pour-marine-le-pen-devant-la-cour-de-cassation",
+          "titre": "Hommage à Ginette Kolinka : l’indécence calculée du Rassemblement national",
+          "url": "https://www.humanite.fr/politique/antisemitisme/hommage-a-ginette-kolinka-lindecence-calculee-du-rassemblement-national",
           "source": "L'Humanité",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
-          "titre": "Vincent Bouget, maire de Nîmes : « J’ai décidé de ne pas baisser les yeux face à l’extrême droite »",
-          "url": "https://www.humanite.fr/politique/extreme-droite/vincent-bouget-maire-de-nimes-jai-decide-de-ne-pas-baisser-les-yeux-face-a-lextreme-droite",
+          "titre": "Le mensonge de Le Pen sur les communistes et Pétain pour justifier la présence du RN à la cérémonie pour Ginette Kolinka",
+          "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/le-mensonge-de-le-pen-sur-les-communistes-et-petain-pour-justifier-la-presence-du-rn-a-la-ceremonie-pour-ginette-kolinka",
           "source": "L'Humanité",
           "date": "2026-12-16"
         },
@@ -53,21 +53,78 @@
       ]
     },
     {
+      "id": "greve",
+      "nom": "les grèves",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "« Notre avenir est en jeu » : les salariés de France Télévisions en grève jeudi 17 décembre pour protester contre les baisses budgétaires",
+          "url": "https://www.humanite.fr/medias/audiovisuel-public/notre-avenir-est-en-jeu-les-salaries-de-france-televisions-en-greve-jeudi-17-decembre-pour-protester-contre-les-baisses-budgetaires",
+          "source": "L'Humanité",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
+          "url": "https://basta.media/greve-data-center-OVH-Gravelines-ouvriers-exposes-a-chaleurs-extremes",
+          "source": "Basta!",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
       "score": 2,
       "titres": [
         {
-          "titre": "Mouvement lycéen : l’école n’a pas à finir le travail de la police",
-          "url": "https://www.humanite.fr/en-debat/mouvement-lyceen/mouvement-lyceen-lecole-na-pas-a-finir-le-travail-de-la-police",
+          "titre": "« Une posture politicienne irresponsable » : la Région Île-de-France suspend 100 000 euros d’aides à la mairie de Saint-Denis-Pierrefitte pour avoir défendu le mouvement lycéen",
+          "url": "https://www.humanite.fr/politique/bally-bagayoko/une-posture-politicienne-irresponsable-la-region-ile-de-france-suspend-100-000-euros-daides-a-la-mairie-de-saint-denis-pierrefitte-pour-avoir-defendu",
+          "source": "L'Humanité",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "Parcoursup : derrière les annonces du gouvernement sur le remplacement de la plateforme, le grand flou dépourvu de moyens",
+          "url": "https://www.humanite.fr/societe/education/parcoursup-derriere-les-annonces-floues-un-choix-politique-sans-les-moyens",
+          "source": "L'Humanité",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "pouvoir",
+      "nom": "le jeu politique",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Existe-t-il un « effet repoussoir » de LFI ? Les enseignements des élections municipales",
+          "url": "https://basta.media/Presidentielle-2027-effet-repoussoir-LFI-enseignements-elections-municipales",
+          "source": "Basta!",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "Présidentielle 2027 : contrairement aux thèmes portés par les candidats, le pouvoir d’achat reste la priorité des Français, loin devant l’immigration",
+          "url": "https://www.humanite.fr/social-et-economie/pouvoir-dachat/presidentielle-2027-contrairement-aux-themes-portes-par-les-candidats-le-pouvoir-dachat-reste-la-priorite-des-francais-loin-devant-limmigration",
+          "source": "L'Humanité",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "vie-chere",
+      "nom": "la vie chère",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Présidentielle 2027 : contrairement aux thèmes portés par les candidats, le pouvoir d’achat reste la priorité des Français, loin devant l’immigration",
+          "url": "https://www.humanite.fr/social-et-economie/pouvoir-dachat/presidentielle-2027-contrairement-aux-themes-portes-par-les-candidats-le-pouvoir-dachat-reste-la-priorite-des-francais-loin-devant-limmigration",
           "source": "L'Humanité",
           "date": "2026-12-16"
         },
         {
-          "titre": "Cuba : face au « blocus criminel », le PCF fournit 32 panneaux solaires à un hôpital pédiatrique",
-          "url": "https://www.humanite.fr/monde/amerique-latine/cuba-face-au-blocus-criminel-le-pcf-fournit-32-panneaux-solaires-a-un-hopital-pediatrique",
-          "source": "L'Humanité",
-          "date": "2026-12-16"
+          "titre": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
+          "url": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
+          "source": "Reporterre",
+          "date": "2026-12-10"
         }
       ]
     }

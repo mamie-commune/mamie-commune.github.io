@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-17",
-  "titresLus": 122,
+  "maj": "2026-12-18",
+  "titresLus": 131,
   "themes": [
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 12,
+      "score": 11,
       "titres": [
         {
           "titre": "Contresens mortel sur l'autoroute A9 : ces automobilistes adeptes de la prise de risque, un phénomène qui inquiète",
@@ -14,41 +14,41 @@
           "date": "2026-12-17"
         },
         {
-          "titre": "Agriculture : entre coupes budgétaires et réchauffement climatique, l’année 2027 risque encore d’appauvrir les producteurs",
-          "url": "https://www.humanite.fr/en-debat/agriculture/agriculture-entre-coupes-budgetaires-et-rechauffement-climatique-lannee-2027-risque-encore-dappauvrir-les-producteurs",
-          "source": "L'Humanité",
+          "titre": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace",
+          "url": "https://reporterre.net/Des-meduses-geantes-devant-une-centrale-nucleaire-la-justice-desavoue-EDF-qui-reclamait-800-000-euros-a-Greenpeace",
+          "source": "Reporterre",
           "date": "2026-12-17"
         },
         {
-          "titre": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
-          "url": "https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration",
+          "titre": "Le glyphosate réautorisé pour les sept prochaines années",
+          "url": "https://reporterre.net/Le-glyphosate-reautorise-pour-les-sept-prochaines-annees",
           "source": "Reporterre",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         }
       ]
     },
     {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
-      "score": 4,
+      "id": "feminisme",
+      "nom": "les violences faites aux femmes",
+      "score": 3,
       "titres": [
         {
-          "titre": "Hommage à Ginette Kolinka : l’indécence calculée du Rassemblement national",
-          "url": "https://www.humanite.fr/politique/antisemitisme/hommage-a-ginette-kolinka-lindecence-calculee-du-rassemblement-national",
+          "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
+          "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
+          "source": "Basta!",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "« C’est bien de débunker tout ça de façon ludique » : au Musée du Patriarcat, on pointe l’absurdité des inégalités femmes-hommes avec humour",
+          "url": "https://www.humanite.fr/feminisme/expositions/cest-bien-de-debunker-tout-ca-de-facon-ludique-au-musee-du-patriarcat-on-pointe-labsurdite-des-inegalites-femmes-hommes-avec-humour",
           "source": "L'Humanité",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "En cavale depuis 14 ans, un homme condamné pour un double viol a été retrouvé dans un petit village des Pyrénées-Orientales",
+          "url": "https://www.franceinfo.fr/faits-divers/en-cavale-depuis-14-ans-un-homme-condamne-pour-un-double-viol-a-ete-retrouve-dans-un-petit-village-des-pyrenees-orientales_8334141.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
           "date": "2026-12-17"
-        },
-        {
-          "titre": "Le mensonge de Le Pen sur les communistes et Pétain pour justifier la présence du RN à la cérémonie pour Ginette Kolinka",
-          "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/le-mensonge-de-le-pen-sur-les-communistes-et-petain-pour-justifier-la-presence-du-rn-a-la-ceremonie-pour-ginette-kolinka",
-          "source": "L'Humanité",
-          "date": "2026-12-16"
-        },
-        {
-          "titre": "À l'extrême droite, la tentation des fossiles « made in France »",
-          "url": "https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France",
-          "source": "Reporterre",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -58,10 +58,10 @@
       "score": 2,
       "titres": [
         {
-          "titre": "« Notre avenir est en jeu » : les salariés de France Télévisions en grève jeudi 17 décembre pour protester contre les baisses budgétaires",
-          "url": "https://www.humanite.fr/medias/audiovisuel-public/notre-avenir-est-en-jeu-les-salaries-de-france-televisions-en-greve-jeudi-17-decembre-pour-protester-contre-les-baisses-budgetaires",
+          "titre": "« Les textes ouvriers font partie de l’histoire tout autant qu’une grève » : Jacques Rancière raconte l’émancipation au cœur de la parole prolétaire",
+          "url": "https://www.humanite.fr/en-debat/histoire/les-textes-ouvriers-font-partie-de-lhistoire-tout-autant-quune-greve-jacques-ranciere-raconte-lemancipation-au-coeur-de-la-parole-proletaire",
           "source": "L'Humanité",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
           "titre": "Grève dans un data center d'OVH : « Ce sont des ouvriers exposés à des chaleurs extrêmes »",
@@ -72,20 +72,20 @@
       ]
     },
     {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
+      "id": "police",
+      "nom": "la répression policière",
       "score": 2,
       "titres": [
         {
-          "titre": "« Une posture politicienne irresponsable » : la Région Île-de-France suspend 100 000 euros d’aides à la mairie de Saint-Denis-Pierrefitte pour avoir défendu le mouvement lycéen",
-          "url": "https://www.humanite.fr/politique/bally-bagayoko/une-posture-politicienne-irresponsable-la-region-ile-de-france-suspend-100-000-euros-daides-a-la-mairie-de-saint-denis-pierrefitte-pour-avoir-defendu",
-          "source": "L'Humanité",
+          "titre": "Var : trois personnes blessées par des tirs policiers dans un refus d'obtempérer, deux ont leur pronostic vital engagé",
+          "url": "https://www.franceinfo.fr/faits-divers/var-trois-personnes-blessees-par-des-tirs-policiers-dans-un-refus-d-obtemperer-dont-deux-au-pronostic-vital-engage_8333613.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
           "date": "2026-12-17"
         },
         {
-          "titre": "Parcoursup : derrière les annonces du gouvernement sur le remplacement de la plateforme, le grand flou dépourvu de moyens",
-          "url": "https://www.humanite.fr/societe/education/parcoursup-derriere-les-annonces-floues-un-choix-politique-sans-les-moyens",
-          "source": "L'Humanité",
+          "titre": "CRA de Toulouse : un homme « scotché » à l’isolement, ayant porté plainte pour violences policières, au tribunal",
+          "url": "https://www.politis.fr/api/proxy/?articleID=540178",
+          "source": "Politis",
           "date": "2026-12-17"
         }
       ]
@@ -96,35 +96,16 @@
       "score": 2,
       "titres": [
         {
+          "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-18"
+        },
+        {
           "titre": "Existe-t-il un « effet repoussoir » de LFI ? Les enseignements des élections municipales",
           "url": "https://basta.media/Presidentielle-2027-effet-repoussoir-LFI-enseignements-elections-municipales",
           "source": "Basta!",
           "date": "2026-12-17"
-        },
-        {
-          "titre": "Présidentielle 2027 : contrairement aux thèmes portés par les candidats, le pouvoir d’achat reste la priorité des Français, loin devant l’immigration",
-          "url": "https://www.humanite.fr/social-et-economie/pouvoir-dachat/presidentielle-2027-contrairement-aux-themes-portes-par-les-candidats-le-pouvoir-dachat-reste-la-priorite-des-francais-loin-devant-limmigration",
-          "source": "L'Humanité",
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": "vie-chere",
-      "nom": "la vie chère",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "Présidentielle 2027 : contrairement aux thèmes portés par les candidats, le pouvoir d’achat reste la priorité des Français, loin devant l’immigration",
-          "url": "https://www.humanite.fr/social-et-economie/pouvoir-dachat/presidentielle-2027-contrairement-aux-themes-portes-par-les-candidats-le-pouvoir-dachat-reste-la-priorite-des-francais-loin-devant-limmigration",
-          "source": "L'Humanité",
-          "date": "2026-12-16"
-        },
-        {
-          "titre": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
-          "url": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
-          "source": "Reporterre",
-          "date": "2026-12-10"
         }
       ]
     }

@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-20",
-  "titresLus": 135,
+  "maj": "2026-12-21",
+  "titresLus": 133,
   "themes": [
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 12,
+      "score": 10,
       "titres": [
         {
           "titre": "REPORTAGE. \"Entre 10 et 15 exploitations complètement détruites\" : en Côte-d’Or, des agriculteurs à bout face aux dégâts causés par les sangliers",
@@ -28,20 +28,45 @@
       ]
     },
     {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 5,
+      "titres": [
+        {
+          "titre": "Lycéen éborgné à Tours : Nuñez refuse de présenter ses excuses et plaide la « décompensation » pour expliquer les violences policières",
+          "url": "https://www.humanite.fr/societe/laurent-nunez/lyceen-eborgne-a-tours-nunez-refuse-de-presenter-ses-excuses-et-plaide-la-decompensation-pour-excuser-les-violences-policieres",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances",
+          "url": "https://www.humanite.fr/societe/acces-a-leducation/mobilisation-lyceenne-a-lens-ulm-les-normaliens-proposent-des-cours-gratuits-aux-lyceens-pendant-les-vacances",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Valérie Pécresse désavouée : la Région n’a pas le pouvoir de sanctionner les lycéens",
+          "url": "https://www.humanite.fr/politique/conseil-regional-dile-de-france/valerie-pecresse-desavouee-la-region-na-pas-le-pouvoir-de-sanctionner-les-lyceens",
+          "source": "L'Humanité",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
       "id": "police",
       "nom": "la répression policière",
       "score": 3,
       "titres": [
         {
+          "titre": "Lycéen éborgné à Tours : Nuñez refuse de présenter ses excuses et plaide la « décompensation » pour expliquer les violences policières",
+          "url": "https://www.humanite.fr/societe/laurent-nunez/lyceen-eborgne-a-tours-nunez-refuse-de-presenter-ses-excuses-et-plaide-la-decompensation-pour-excuser-les-violences-policieres",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
+        },
+        {
           "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
           "url": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
           "source": "Reporterre",
-          "date": "2026-12-19"
-        },
-        {
-          "titre": "Quai de Valmy à Paris, la police nasse et fouille chaque manifestant",
-          "url": "https://www.humanite.fr/-/-/quai-de-valmy-a-paris-la-police-nasse-et-fouille-chaque-manifestant-2",
-          "source": "L'Humanité",
           "date": "2026-12-19"
         },
         {
@@ -53,29 +78,16 @@
       ]
     },
     {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
-          "url": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-          "source": "Reporterre",
-          "date": "2026-12-19"
-        },
-        {
-          "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
-          "url": "https://www.politis.fr/api/proxy/?articleID=540809",
-          "source": "Politis",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
       "id": "pouvoir",
       "nom": "le jeu politique",
-      "score": 2,
+      "score": 3,
       "titres": [
+        {
+          "titre": "Fin de l’administration autonome au Rojava, dissolution du PKK en Turquie, guerre en Iran… Au Moyen-Orient, le peuple kurde à l’heure de choix contrariés",
+          "url": "https://www.humanite.fr/monde/guerre-en-iran/fin-de-ladministration-autonome-au-rojava-dissolution-du-pkk-en-turquie-guerre-en-iran-au-moyen-orient-le-peuple-kurde-a-lheure-de-choix-contraries",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
+        },
         {
           "titre": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
           "url": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bfrance%5D",
@@ -87,6 +99,44 @@
           "url": "https://basta.media/Presidentielle-2027-effet-repoussoir-LFI-enseignements-elections-municipales",
           "source": "Basta!",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Canon français : à Colmar, Marine Le Pen fustige les « pisse-vinaigre d’extrême gauche »",
+          "url": "https://www.humanite.fr/politique/extreme-droite/canon-francais-a-colmar-marine-le-pen-fustige-les-pisse-vinaigre-dextreme-gauche",
+          "source": "L'Humanité",
+          "date": "2026-12-20"
+        },
+        {
+          "titre": "Petit-fils de franquiste, xénophobe… Qui est Santiago Abascal, chef du parti d’extrême droite espagnol Vox ?",
+          "url": "https://www.humanite.fr/monde/espagne/petit-fils-de-franquiste-xenophobe-qui-est-santiago-abascal-chef-du-parti-dextreme-droite-espagnol-vox",
+          "source": "L'Humanité",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "feminisme",
+      "nom": "les violences faites aux femmes",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Viols sous soumission chimique : l’ex-élu britannique Philip Young fixé sur sa peine ce lundi dans une affaire rappelant l’horreur de Mazan",
+          "url": "https://www.humanite.fr/monde/culture-du-viol/viols-sous-soumission-chimique-lex-elu-britannique-philip-young-fixe-sur-sa-peine-ce-lundi-dans-une-affaire-rappelant-lhorreur-de-mazan",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
+          "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
+          "source": "Basta!",
+          "date": "2026-12-18"
         }
       ]
     }

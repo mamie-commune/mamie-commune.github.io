@@ -1,104 +1,29 @@
 {
-  "maj": "2026-12-21",
-  "titresLus": 133,
+  "maj": "2026-12-22",
+  "titresLus": 77,
   "themes": [
-    {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 10,
-      "titres": [
-        {
-          "titre": "REPORTAGE. \"Entre 10 et 15 exploitations complètement détruites\" : en Côte-d’Or, des agriculteurs à bout face aux dégâts causés par les sangliers",
-          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-entre-10-et-15-exploitations-completement-detruites-en-cote-d-or-des-agriculteurs-a-bout-face-aux-degats-causes-par-les-sangliers_8305593.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-20"
-        },
-        {
-          "titre": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
-          "url": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
-          "source": "Reporterre",
-          "date": "2026-12-18"
-        },
-        {
-          "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
-          "url": "https://www.politis.fr/api/proxy/?articleID=538927",
-          "source": "Politis",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
-      "score": 5,
-      "titres": [
-        {
-          "titre": "Lycéen éborgné à Tours : Nuñez refuse de présenter ses excuses et plaide la « décompensation » pour expliquer les violences policières",
-          "url": "https://www.humanite.fr/societe/laurent-nunez/lyceen-eborgne-a-tours-nunez-refuse-de-presenter-ses-excuses-et-plaide-la-decompensation-pour-excuser-les-violences-policieres",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
-        },
-        {
-          "titre": "Mobilisation lycéenne : à l’ENS Ulm, les normaliens proposent des cours gratuits aux lycéens pendant les vacances",
-          "url": "https://www.humanite.fr/societe/acces-a-leducation/mobilisation-lyceenne-a-lens-ulm-les-normaliens-proposent-des-cours-gratuits-aux-lyceens-pendant-les-vacances",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
-        },
-        {
-          "titre": "Valérie Pécresse désavouée : la Région n’a pas le pouvoir de sanctionner les lycéens",
-          "url": "https://www.humanite.fr/politique/conseil-regional-dile-de-france/valerie-pecresse-desavouee-la-region-na-pas-le-pouvoir-de-sanctionner-les-lyceens",
-          "source": "L'Humanité",
-          "date": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "id": "police",
-      "nom": "la répression policière",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "Lycéen éborgné à Tours : Nuñez refuse de présenter ses excuses et plaide la « décompensation » pour expliquer les violences policières",
-          "url": "https://www.humanite.fr/societe/laurent-nunez/lyceen-eborgne-a-tours-nunez-refuse-de-presenter-ses-excuses-et-plaide-la-decompensation-pour-excuser-les-violences-policieres",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
-        },
-        {
-          "titre": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
-          "url": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-          "source": "Reporterre",
-          "date": "2026-12-19"
-        },
-        {
-          "titre": "CRA de Toulouse : un homme « scotché » à l’isolement, ayant porté plainte pour violences policières, au tribunal",
-          "url": "https://www.politis.fr/api/proxy/?articleID=540178",
-          "source": "Politis",
-          "date": "2026-12-17"
-        }
-      ]
-    },
     {
       "id": "pouvoir",
       "nom": "le jeu politique",
-      "score": 3,
+      "score": 4,
       "titres": [
         {
-          "titre": "Fin de l’administration autonome au Rojava, dissolution du PKK en Turquie, guerre en Iran… Au Moyen-Orient, le peuple kurde à l’heure de choix contrariés",
-          "url": "https://www.humanite.fr/monde/guerre-en-iran/fin-de-ladministration-autonome-au-rojava-dissolution-du-pkk-en-turquie-guerre-en-iran-au-moyen-orient-le-peuple-kurde-a-lheure-de-choix-contraries",
+          "titre": "Présidentielle 2027 : après l’accord avec Mélenchon, Amine Kessaci quitte le porte-parolat des Écologistes et pourrait rallier Glucksmann",
+          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-apres-laccord-avec-melenchon-amine-kessaci-quitte-le-porte-parolat-des-ecologistes-et-pourrait-rallier-glucksmann",
           "source": "L'Humanité",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
+          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
+          "source": "Basta!",
           "date": "2026-12-21"
         },
         {
-          "titre": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
-          "url": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-20"
-        },
-        {
-          "titre": "Existe-t-il un « effet repoussoir » de LFI ? Les enseignements des élections municipales",
-          "url": "https://basta.media/Presidentielle-2027-effet-repoussoir-LFI-enseignements-elections-municipales",
-          "source": "Basta!",
-          "date": "2026-12-17"
+          "titre": "Présidentielle 2027 : comment la gauche compte mettre fin au privilège fiscal des ultra-riches",
+          "url": "https://www.humanite.fr/politique/budget/presidentielle-2027-comment-la-gauche-compte-mettre-fin-au-privilege-fiscal-des-ultra-riches",
+          "source": "L'Humanité",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -108,16 +33,16 @@
       "score": 2,
       "titres": [
         {
-          "titre": "Canon français : à Colmar, Marine Le Pen fustige les « pisse-vinaigre d’extrême gauche »",
-          "url": "https://www.humanite.fr/politique/extreme-droite/canon-francais-a-colmar-marine-le-pen-fustige-les-pisse-vinaigre-dextreme-gauche",
+          "titre": "L’ancien chef du GUD Frédéric Chatillon a participé à la campagne européenne de Jordan Bardella, selon Libération",
+          "url": "https://www.humanite.fr/politique/extreme-droite/lancien-chef-du-gud-frederic-chatillon-a-participe-a-la-campagne-europeenne-de-jordan-bardella-selon-liberation",
           "source": "L'Humanité",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
-          "titre": "Petit-fils de franquiste, xénophobe… Qui est Santiago Abascal, chef du parti d’extrême droite espagnol Vox ?",
-          "url": "https://www.humanite.fr/monde/espagne/petit-fils-de-franquiste-xenophobe-qui-est-santiago-abascal-chef-du-parti-dextreme-droite-espagnol-vox",
+          "titre": "Entre David Lisnard et Marine Le Pen, la course à qui sera le plus xénophobe et libéral est lancée",
+          "url": "https://www.humanite.fr/politique/david-lisnard/entre-david-lisnard-et-marine-le-pen-la-course-a-qui-sera-le-plus-xenophobe-et-liberal-est-lancee",
           "source": "L'Humanité",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         }
       ]
     },
@@ -127,15 +52,34 @@
       "score": 2,
       "titres": [
         {
-          "titre": "Viols sous soumission chimique : l’ex-élu britannique Philip Young fixé sur sa peine ce lundi dans une affaire rappelant l’horreur de Mazan",
-          "url": "https://www.humanite.fr/monde/culture-du-viol/viols-sous-soumission-chimique-lex-elu-britannique-philip-young-fixe-sur-sa-peine-ce-lundi-dans-une-affaire-rappelant-lhorreur-de-mazan",
+          "titre": "« La compassion envers les victimes doit se traduire par des actes » : la nomination de l’archevêque de Paris comme cardinal contestée pour sa gestion d’une affaire de violences sexuelles",
+          "url": "https://www.humanite.fr/societe/eglise-catholique/la-compassion-envers-les-victimes-doit-se-traduire-par-des-actes-la-nomination-de-larcheveque-de-paris-comme-cardinal-contestee-pour-sa-gestion-dune-af",
           "source": "L'Humanité",
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         {
           "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
           "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
           "source": "Basta!",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Nucléaire, IA, réindustrialisation : que contient Empreinte 2050, le plan climat du PCF",
+          "url": "https://www.humanite.fr/environnement/climat/nucleaire-ia-reindustrialisation-que-contient-empreinte-2050-le-plan-climat-du-pcf",
+          "source": "L'Humanité",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
+          "url": "https://www.politis.fr/api/proxy/?articleID=538927",
+          "source": "Politis",
           "date": "2026-12-18"
         }
       ]

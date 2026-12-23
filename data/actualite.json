@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-22",
-  "titresLus": 77,
+  "maj": "2026-12-23",
+  "titresLus": 74,
   "themes": [
     {
       "id": "pouvoir",
@@ -8,59 +8,71 @@
       "score": 4,
       "titres": [
         {
-          "titre": "Présidentielle 2027 : après l’accord avec Mélenchon, Amine Kessaci quitte le porte-parolat des Écologistes et pourrait rallier Glucksmann",
-          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-apres-laccord-avec-melenchon-amine-kessaci-quitte-le-porte-parolat-des-ecologistes-et-pourrait-rallier-glucksmann",
+          "titre": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
+          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
           "source": "L'Humanité",
-          "date": "2026-12-22"
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Espagne : après les législatives, droite et extrême droite incapables de se mettre d’accord",
+          "url": "https://www.humanite.fr/monde/espagne/espagne-apres-les-legislatives-droite-et-extreme-droite-incapables-de-se-mettre-daccord",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
         },
         {
           "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
           "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
           "source": "Basta!",
           "date": "2026-12-21"
-        },
-        {
-          "titre": "Présidentielle 2027 : comment la gauche compte mettre fin au privilège fiscal des ultra-riches",
-          "url": "https://www.humanite.fr/politique/budget/presidentielle-2027-comment-la-gauche-compte-mettre-fin-au-privilege-fiscal-des-ultra-riches",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
         }
       ]
     },
     {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
-      "score": 2,
+      "id": "greve",
+      "nom": "les grèves",
+      "score": 3,
       "titres": [
         {
-          "titre": "L’ancien chef du GUD Frédéric Chatillon a participé à la campagne européenne de Jordan Bardella, selon Libération",
-          "url": "https://www.humanite.fr/politique/extreme-droite/lancien-chef-du-gud-frederic-chatillon-a-participe-a-la-campagne-europeenne-de-jordan-bardella-selon-liberation",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
-        },
-        {
-          "titre": "Entre David Lisnard et Marine Le Pen, la course à qui sera le plus xénophobe et libéral est lancée",
-          "url": "https://www.humanite.fr/politique/david-lisnard/entre-david-lisnard-et-marine-le-pen-la-course-a-qui-sera-le-plus-xenophobe-et-liberal-est-lancee",
-          "source": "L'Humanité",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "id": "feminisme",
-      "nom": "les violences faites aux femmes",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "« La compassion envers les victimes doit se traduire par des actes » : la nomination de l’archevêque de Paris comme cardinal contestée pour sa gestion d’une affaire de violences sexuelles",
-          "url": "https://www.humanite.fr/societe/eglise-catholique/la-compassion-envers-les-victimes-doit-se-traduire-par-des-actes-la-nomination-de-larcheveque-de-paris-comme-cardinal-contestee-pour-sa-gestion-dune-af",
-          "source": "L'Humanité",
-          "date": "2026-12-22"
-        },
-        {
-          "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
-          "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
+          "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
+          "url": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
           "source": "Basta!",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
+          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Le Congrès de Nouvelle-Calédonie vote des réformes des retraites et de l'Assurance-maladie dans l'archipel",
+          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Lycéen éborgné à Tours : les parents de Maël dénoncent l’« attitude puérile et inhumaine » des policiers",
+          "url": "https://www.humanite.fr/societe/lyceens/lyceen-eborgne-a-tours-les-parents-de-mael-denoncent-l-attitude-puerile-et-inhumaine-des-policiers",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Mouvement lycéen : le Conseil d’Etat rejette un recours contre les « placements en garde à vue massifs » des mineurs et l’usage de gaz lacrymogène",
+          "url": "https://www.humanite.fr/societe/igpn/mouvement-lyceen-le-conseil-detat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-des-mineurs-et-lusage-de-gaz-lacrymogene",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
+          "url": "https://www.politis.fr/api/proxy/?articleID=540809",
+          "source": "Politis",
           "date": "2026-12-18"
         }
       ]
@@ -68,12 +80,18 @@
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 2,
+      "score": 3,
       "titres": [
         {
-          "titre": "Nucléaire, IA, réindustrialisation : que contient Empreinte 2050, le plan climat du PCF",
-          "url": "https://www.humanite.fr/environnement/climat/nucleaire-ia-reindustrialisation-que-contient-empreinte-2050-le-plan-climat-du-pcf",
+          "titre": "Valérie Masson-Delmotte : la climatologue passionnée qui multiplie les alertes sur le réchauffement",
+          "url": "https://www.humanite.fr/environnement/climat/valerie-masson-delmotte-la-climatologue-passionnee-qui-multiplie-les-alertes-sur-le-rechauffement",
           "source": "L'Humanité",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "REPORTAGE. \"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
           "date": "2026-12-22"
         },
         {

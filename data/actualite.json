@@ -1,54 +1,29 @@
 {
-  "maj": "2026-12-23",
-  "titresLus": 74,
+  "maj": "2026-12-24",
+  "titresLus": 66,
   "themes": [
     {
       "id": "pouvoir",
       "nom": "le jeu politique",
-      "score": 4,
+      "score": 6,
       "titres": [
         {
-          "titre": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
-          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
-          "source": "L'Humanité",
-          "date": "2026-12-23"
-        },
-        {
-          "titre": "Espagne : après les législatives, droite et extrême droite incapables de se mettre d’accord",
-          "url": "https://www.humanite.fr/monde/espagne/espagne-apres-les-legislatives-droite-et-extreme-droite-incapables-de-se-mettre-daccord",
-          "source": "L'Humanité",
-          "date": "2026-12-23"
-        },
-        {
-          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
-          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
-          "source": "Basta!",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "id": "greve",
-      "nom": "les grèves",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
-          "url": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
-          "source": "Basta!",
-          "date": "2026-12-23"
-        },
-        {
-          "titre": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
-          "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
-          "source": "L'Humanité",
-          "date": "2026-12-23"
-        },
-        {
-          "titre": "Le Congrès de Nouvelle-Calédonie vote des réformes des retraites et de l'Assurance-maladie dans l'archipel",
-          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-22"
+          "date": "2026-12-24"
+        },
+        {
+          "titre": "REPORTAGE. \"Les gens ici ont envie de faire la fête\" : dans un cabaret près de Strasbourg, la présidentielle est évitée mais les préoccupations bien présentes",
+          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gens-ici-ont-envie-de-faire-la-fete-dans-un-cabaret-pres-de-strasbourg-la-presidentielle-est-evitee-mais-les-preoccupations-bien-presentes_8314599.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-24"
+        },
+        {
+          "titre": "Présidentielle 2027 : le dernier tripatouillage d’Emmanuel Macron",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-le-dernier-tripatouillage-demmanuel-macron",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -58,16 +33,16 @@
       "score": 3,
       "titres": [
         {
-          "titre": "Lycéen éborgné à Tours : les parents de Maël dénoncent l’« attitude puérile et inhumaine » des policiers",
-          "url": "https://www.humanite.fr/societe/lyceens/lyceen-eborgne-a-tours-les-parents-de-mael-denoncent-l-attitude-puerile-et-inhumaine-des-policiers",
+          "titre": "« Un risque majeur de discrimination » : les organisations étudiantes vent debout contre le nouveau sort réservé aux élèves en situation de handicap",
+          "url": "https://www.humanite.fr/societe/ecole-polytechnique/un-risque-majeur-de-discrimination-les-organisations-etudiantes-vent-debout-contre-le-nouveau-sort-reserve-aux-eleves-en-situation-de-handicap",
           "source": "L'Humanité",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
-          "titre": "Mouvement lycéen : le Conseil d’Etat rejette un recours contre les « placements en garde à vue massifs » des mineurs et l’usage de gaz lacrymogène",
-          "url": "https://www.humanite.fr/societe/igpn/mouvement-lyceen-le-conseil-detat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-des-mineurs-et-lusage-de-gaz-lacrymogene",
+          "titre": "Serbie : qui est Dejan Soskic, l’économiste libéral désigné par la Liste étudiante comme premier ministre",
+          "url": "https://www.humanite.fr/monde/premier-ministre/serbie-qui-est-dejan-soskic-leconomiste-liberal-designe-par-la-liste-etudiante-comme-premier-ministre",
           "source": "L'Humanité",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
           "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
@@ -78,21 +53,34 @@
       ]
     },
     {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 3,
+      "id": "feminisme",
+      "nom": "les violences faites aux femmes",
+      "score": 2,
       "titres": [
         {
-          "titre": "Valérie Masson-Delmotte : la climatologue passionnée qui multiplie les alertes sur le réchauffement",
-          "url": "https://www.humanite.fr/environnement/climat/valerie-masson-delmotte-la-climatologue-passionnee-qui-multiplie-les-alertes-sur-le-rechauffement",
+          "titre": "Féminicide par procuration : un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin",
+          "url": "https://www.humanite.fr/feminisme/feminicides/feminicide-par-procuration-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin",
           "source": "L'Humanité",
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         {
-          "titre": "REPORTAGE. \"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-22"
+          "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
+          "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
+          "source": "Basta!",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Comment les incendies et inondations liés à El Niño révèlent l’inaction climatique de l’Indonésie",
+          "url": "https://www.humanite.fr/environnement/climat/comment-les-incendies-et-inondations-lies-a-el-nino-revelent-linaction-climatique-de-lindonesie",
+          "source": "L'Humanité",
+          "date": "2026-12-23"
         },
         {
           "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",

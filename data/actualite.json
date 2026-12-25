@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-24",
-  "titresLus": 66,
+  "maj": "2026-12-25",
+  "titresLus": 52,
   "themes": [
     {
       "id": "pouvoir",
       "nom": "le jeu politique",
-      "score": 6,
+      "score": 3,
       "titres": [
         {
           "titre": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
@@ -20,29 +20,23 @@
           "date": "2026-12-24"
         },
         {
-          "titre": "Présidentielle 2027 : le dernier tripatouillage d’Emmanuel Macron",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-le-dernier-tripatouillage-demmanuel-macron",
-          "source": "L'Humanité",
-          "date": "2026-12-23"
+          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
+          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
+          "source": "Basta!",
+          "date": "2026-12-21"
         }
       ]
     },
     {
       "id": "jeunesse",
       "nom": "la jeunesse en lutte",
-      "score": 3,
+      "score": 2,
       "titres": [
         {
-          "titre": "« Un risque majeur de discrimination » : les organisations étudiantes vent debout contre le nouveau sort réservé aux élèves en situation de handicap",
-          "url": "https://www.humanite.fr/societe/ecole-polytechnique/un-risque-majeur-de-discrimination-les-organisations-etudiantes-vent-debout-contre-le-nouveau-sort-reserve-aux-eleves-en-situation-de-handicap",
+          "titre": "« Le mouvement lycéen montre que l’avenir se conjugue au présent » : le philosophe Michaël Fœssel décrypte la mobilisation de la Gen Z",
+          "url": "https://www.humanite.fr/societe/etudiants/le-mouvement-lyceen-montre-que-lavenir-se-conjugue-au-present-le-philosophe-michael-foessel-decrypte-la-mobilisation-de-la-gen-z",
           "source": "L'Humanité",
-          "date": "2026-12-24"
-        },
-        {
-          "titre": "Serbie : qui est Dejan Soskic, l’économiste libéral désigné par la Liste étudiante comme premier ministre",
-          "url": "https://www.humanite.fr/monde/premier-ministre/serbie-qui-est-dejan-soskic-leconomiste-liberal-designe-par-la-liste-etudiante-comme-premier-ministre",
-          "source": "L'Humanité",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
@@ -53,34 +47,15 @@
       ]
     },
     {
-      "id": "feminisme",
-      "nom": "les violences faites aux femmes",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "Féminicide par procuration : un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin",
-          "url": "https://www.humanite.fr/feminisme/feminicides/feminicide-par-procuration-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin",
-          "source": "L'Humanité",
-          "date": "2026-12-24"
-        },
-        {
-          "titre": "Loi intégrale, réponse face à Némésis : les désaccords qui divisent le mouvement féministe",
-          "url": "https://basta.media/loi-integrale-reponse-face-a-nemesis-les-desaccords-qui-divisent-le-mouvement-feministe",
-          "source": "Basta!",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
       "id": "terre",
       "nom": "la terre et l'eau",
       "score": 2,
       "titres": [
         {
-          "titre": "Comment les incendies et inondations liés à El Niño révèlent l’inaction climatique de l’Indonésie",
-          "url": "https://www.humanite.fr/environnement/climat/comment-les-incendies-et-inondations-lies-a-el-nino-revelent-linaction-climatique-de-lindonesie",
+          "titre": "Saint-nectaire, champagne, poulets du Périgord… Les AOC vont-elles survivre au réchauffement climatique ?",
+          "url": "https://www.humanite.fr/environnement/agriculture/saint-nectaire-champagne-poulets-du-perigord-les-aoc-vont-elles-survivre-au-rechauffement-climatique",
           "source": "L'Humanité",
-          "date": "2026-12-23"
+          "date": "2026-12-25"
         },
         {
           "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",

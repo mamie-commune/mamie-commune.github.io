@@ -1,67 +1,23 @@
 {
-  "maj": "2026-12-25",
-  "titresLus": 52,
+  "maj": "2026-12-26",
+  "titresLus": 24,
   "themes": [
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
-          "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-24"
-        },
-        {
-          "titre": "REPORTAGE. \"Les gens ici ont envie de faire la fête\" : dans un cabaret près de Strasbourg, la présidentielle est évitée mais les préoccupations bien présentes",
-          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gens-ici-ont-envie-de-faire-la-fete-dans-un-cabaret-pres-de-strasbourg-la-presidentielle-est-evitee-mais-les-preoccupations-bien-presentes_8314599.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-24"
-        },
-        {
-          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
-          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
-          "source": "Basta!",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
       "score": 2,
       "titres": [
         {
-          "titre": "« Le mouvement lycéen montre que l’avenir se conjugue au présent » : le philosophe Michaël Fœssel décrypte la mobilisation de la Gen Z",
-          "url": "https://www.humanite.fr/societe/etudiants/le-mouvement-lyceen-montre-que-lavenir-se-conjugue-au-present-le-philosophe-michael-foessel-decrypte-la-mobilisation-de-la-gen-z",
+          "titre": "Pourquoi Le Pen ne peut pas présider la République",
+          "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/pourquoi-le-pen-ne-peut-pas-presider-la-republique",
           "source": "L'Humanité",
-          "date": "2026-12-25"
+          "date": "2026-12-26"
         },
         {
-          "titre": "Les visages du mouvement lycéen et étudiant pris pour cibles",
-          "url": "https://www.politis.fr/api/proxy/?articleID=540809",
-          "source": "Politis",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "Saint-nectaire, champagne, poulets du Périgord… Les AOC vont-elles survivre au réchauffement climatique ?",
-          "url": "https://www.humanite.fr/environnement/agriculture/saint-nectaire-champagne-poulets-du-perigord-les-aoc-vont-elles-survivre-au-rechauffement-climatique",
+          "titre": "Football : comment l’extrême droite gagne du terrain dans les tribunes françaises",
+          "url": "https://www.humanite.fr/politique/extreme-droite/football-comment-lextreme-droite-gagne-du-terrain-dans-les-tribunes-francaises",
           "source": "L'Humanité",
           "date": "2026-12-25"
-        },
-        {
-          "titre": "Héritage colonial : le climat, autre facteur d’injustice pour les Outre-mer",
-          "url": "https://www.politis.fr/api/proxy/?articleID=538927",
-          "source": "Politis",
-          "date": "2026-12-18"
         }
       ]
     }

@@ -1,23 +1,23 @@
 {
-  "maj": "2026-12-26",
-  "titresLus": 24,
+  "maj": "2026-12-27",
+  "titresLus": 45,
   "themes": [
     {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
+      "id": "pouvoir",
+      "nom": "le jeu politique",
       "score": 2,
       "titres": [
         {
-          "titre": "Pourquoi Le Pen ne peut pas présider la République",
-          "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/pourquoi-le-pen-ne-peut-pas-presider-la-republique",
+          "titre": "Réseaux sociaux et présidentielle 2027 : comment les algorithmes fabriquent l’élection",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/reseaux-sociaux-et-presidentielle-2027-comment-les-algorithmes-fabriquent-lelection",
           "source": "L'Humanité",
           "date": "2026-12-26"
         },
         {
-          "titre": "Football : comment l’extrême droite gagne du terrain dans les tribunes françaises",
-          "url": "https://www.humanite.fr/politique/extreme-droite/football-comment-lextreme-droite-gagne-du-terrain-dans-les-tribunes-francaises",
-          "source": "L'Humanité",
-          "date": "2026-12-25"
+          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
+          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
+          "source": "Basta!",
+          "date": "2026-12-21"
         }
       ]
     }

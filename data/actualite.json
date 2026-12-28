@@ -1,23 +1,29 @@
 {
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
   "titresLus": 45,
   "themes": [
     {
-      "id": "pouvoir",
-      "nom": "le jeu politique",
-      "score": 2,
+      "id": "greve",
+      "nom": "les grèves",
+      "score": 3,
       "titres": [
         {
-          "titre": "Réseaux sociaux et présidentielle 2027 : comment les algorithmes fabriquent l’élection",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/reseaux-sociaux-et-presidentielle-2027-comment-les-algorithmes-fabriquent-lelection",
+          "titre": "Après plus de cent jours de grève des femmes de chambre, la crise s’enlise à l’Imperator de Nîmes",
+          "url": "https://www.humanite.fr/social-et-economie/bas-salaires/apres-plus-de-cent-jours-de-greve-des-femmes-de-chambre-la-crise-senlise-a-limperator-de-nimes",
           "source": "L'Humanité",
-          "date": "2026-12-26"
+          "date": "2026-12-28"
         },
         {
-          "titre": "19 décembre : entre pression policière, parentale et scolaire, ces jeunes décidés à rester mobilisés « jusqu'à la présidentielle »",
-          "url": "https://basta.media/19-decembre-entre-pression-policiere-parentale-et-scolaire-ces-jeunes-decides-a-rester-mobilises-jusqu-au-presidentielles",
+          "titre": "La CGT invite à participer aux rassemblements",
+          "url": "https://www.humanite.fr/-/-/la-cgt-invite-a-participer-aux-rassemblements",
+          "source": "L'Humanité",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
+          "url": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
           "source": "Basta!",
-          "date": "2026-12-21"
+          "date": "2026-12-23"
         }
       ]
     }

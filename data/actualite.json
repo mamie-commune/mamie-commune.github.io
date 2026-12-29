@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-28",
-  "titresLus": 45,
+  "maj": "2026-12-29",
+  "titresLus": 44,
   "themes": [
     {
       "id": "greve",
@@ -8,15 +8,15 @@
       "score": 3,
       "titres": [
         {
-          "titre": "Après plus de cent jours de grève des femmes de chambre, la crise s’enlise à l’Imperator de Nîmes",
-          "url": "https://www.humanite.fr/social-et-economie/bas-salaires/apres-plus-de-cent-jours-de-greve-des-femmes-de-chambre-la-crise-senlise-a-limperator-de-nimes",
+          "titre": "Aishe Ghosh, responsable du plus grand syndicat étudiant d’Inde, arrêtée pour son soutien à Cuba",
+          "url": "https://www.humanite.fr/-/-/aishe-ghosh-responsable-du-plus-grand-syndicat-etudiant-dinde-arretee-pour-son-soutien-a-cuba",
           "source": "L'Humanité",
-          "date": "2026-12-28"
+          "date": "2026-12-29"
         },
         {
-          "titre": "La CGT invite à participer aux rassemblements",
-          "url": "https://www.humanite.fr/-/-/la-cgt-invite-a-participer-aux-rassemblements",
-          "source": "L'Humanité",
+          "titre": "\"Les roseaux sont tellement hauts, on ne voyait plus\" : une retraitée sauvée de la noyade par un militaire",
+          "url": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
           "date": "2026-12-28"
         },
         {
@@ -24,6 +24,31 @@
           "url": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
           "source": "Basta!",
           "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 3,
+      "titres": [
+        {
+          "titre": "Blocus, tentatives d’assassinat, guerre bactériologique… 68 ans de coups tordus des Etats-Unis contre Cuba",
+          "url": "https://www.humanite.fr/-/-/blocus-tentatives-dassassinat-guerre-bacteriologique-68-ans-de-coups-tordus-des-etats-unis-contre-cuba-2",
+          "source": "L'Humanité",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Aishe Ghosh, responsable du plus grand syndicat étudiant d’Inde, arrêtée pour son soutien à Cuba",
+          "url": "https://www.humanite.fr/-/-/aishe-ghosh-responsable-du-plus-grand-syndicat-etudiant-dinde-arretee-pour-son-soutien-a-cuba",
+          "source": "L'Humanité",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
+          "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-28"
         }
       ]
     }

@@ -1,54 +1,54 @@
 {
-  "maj": "2026-12-29",
-  "titresLus": 44,
+  "maj": "2026-12-30",
+  "titresLus": 48,
   "themes": [
     {
-      "id": "greve",
-      "nom": "les grèves",
-      "score": 3,
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 5,
       "titres": [
         {
-          "titre": "Aishe Ghosh, responsable du plus grand syndicat étudiant d’Inde, arrêtée pour son soutien à Cuba",
-          "url": "https://www.humanite.fr/-/-/aishe-ghosh-responsable-du-plus-grand-syndicat-etudiant-dinde-arretee-pour-son-soutien-a-cuba",
-          "source": "L'Humanité",
-          "date": "2026-12-29"
-        },
-        {
-          "titre": "\"Les roseaux sont tellement hauts, on ne voyait plus\" : une retraitée sauvée de la noyade par un militaire",
-          "url": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+          "titre": "En 2026, l'agriculture en Bretagne a souffert des \"effets de la sécheresse\" et d'une mauvaise conjoncture économique\", selon la chambre d'agriculture régionale",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/en-2026-l-agriculture-en-bretagne-a-souffert-des-effets-de-la-secheresse-et-d-une-mauvaise-conjoncture-economique-selon-la-chambre-d-agriculture-regionale_8349596.html#xtor=RSS-3-%5Bfrance%5D",
           "source": "franceinfo",
-          "date": "2026-12-28"
+          "date": "2026-12-30"
         },
         {
-          "titre": "Dans les librairies, ce « conflit de loyauté » qui freine les augmentations de salaires",
-          "url": "https://basta.media/Librairies-conflit-de-loyaute-qui-freine-les-augmentations-de-salaires-negociations",
-          "source": "Basta!",
-          "date": "2026-12-23"
+          "titre": "Les enjeux climatiques et l’élection présidentielle",
+          "url": "https://www.humanite.fr/en-debat/environnement/les-enjeux-climatiques-et-lelection-presidentielle",
+          "source": "L'Humanité",
+          "date": "2026-12-30"
+        },
+        {
+          "titre": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne",
+          "url": "https://www.humanite.fr/environnement/arabie-saoudite/climat-malak-al-nory-discrete-cle-de-voute-de-la-strategie-dobstruction-saoudienne",
+          "source": "L'Humanité",
+          "date": "2026-12-30"
         }
       ]
     },
     {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
+      "id": "police",
+      "nom": "la répression policière",
       "score": 3,
       "titres": [
         {
-          "titre": "Blocus, tentatives d’assassinat, guerre bactériologique… 68 ans de coups tordus des Etats-Unis contre Cuba",
-          "url": "https://www.humanite.fr/-/-/blocus-tentatives-dassassinat-guerre-bacteriologique-68-ans-de-coups-tordus-des-etats-unis-contre-cuba-2",
-          "source": "L'Humanité",
+          "titre": "Affaire Michel Zecler : Samia El Khalfaoui revient sur le caractère raciste de la violence policière",
+          "url": "https://basta.media/affaire-michel-zecler-samia-el-khalfaoui-revient-sur-le-caractere-raciste-de-la",
+          "source": "Basta!",
           "date": "2026-12-29"
         },
         {
-          "titre": "Aishe Ghosh, responsable du plus grand syndicat étudiant d’Inde, arrêtée pour son soutien à Cuba",
-          "url": "https://www.humanite.fr/-/-/aishe-ghosh-responsable-du-plus-grand-syndicat-etudiant-dinde-arretee-pour-son-soutien-a-cuba",
-          "source": "L'Humanité",
+          "titre": "Assa Traoré : « Nos frères étaient des \"bavures policières\" »",
+          "url": "https://basta.media/assa-traore-nos-freres-etaient-des-bavures-policieres",
+          "source": "Basta!",
           "date": "2026-12-29"
         },
         {
-          "titre": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
-          "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-28"
+          "titre": "Répression du mouvement lycéen : les académies autorisées à sanctionner les élèves sans l’aval des proviseurs",
+          "url": "https://www.humanite.fr/societe/education-nationale/repression-du-mouvement-lyceen-les-academies-autorisees-a-sanctionner-les-eleves-sans-laval-des-proviseurs",
+          "source": "L'Humanité",
+          "date": "2026-12-29"
         }
       ]
     }

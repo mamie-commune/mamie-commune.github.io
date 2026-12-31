@@ -1,37 +1,18 @@
 {
-  "maj": "2026-12-30",
-  "titresLus": 48,
+  "maj": "2026-12-31",
+  "titresLus": 54,
   "themes": [
-    {
-      "id": "terre",
-      "nom": "la terre et l'eau",
-      "score": 5,
-      "titres": [
-        {
-          "titre": "En 2026, l'agriculture en Bretagne a souffert des \"effets de la sécheresse\" et d'une mauvaise conjoncture économique\", selon la chambre d'agriculture régionale",
-          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/en-2026-l-agriculture-en-bretagne-a-souffert-des-effets-de-la-secheresse-et-d-une-mauvaise-conjoncture-economique-selon-la-chambre-d-agriculture-regionale_8349596.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-30"
-        },
-        {
-          "titre": "Les enjeux climatiques et l’élection présidentielle",
-          "url": "https://www.humanite.fr/en-debat/environnement/les-enjeux-climatiques-et-lelection-presidentielle",
-          "source": "L'Humanité",
-          "date": "2026-12-30"
-        },
-        {
-          "titre": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne",
-          "url": "https://www.humanite.fr/environnement/arabie-saoudite/climat-malak-al-nory-discrete-cle-de-voute-de-la-strategie-dobstruction-saoudienne",
-          "source": "L'Humanité",
-          "date": "2026-12-30"
-        }
-      ]
-    },
     {
       "id": "police",
       "nom": "la répression policière",
       "score": 3,
       "titres": [
+        {
+          "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
+          "url": "https://basta.media/repression-du-mouvement-lyceen-un-decret-acte-la-nouvelle-derive-autoritaire-du-gouvernement",
+          "source": "Basta!",
+          "date": "2026-12-30"
+        },
         {
           "titre": "Affaire Michel Zecler : Samia El Khalfaoui revient sur le caractère raciste de la violence policière",
           "url": "https://basta.media/affaire-michel-zecler-samia-el-khalfaoui-revient-sur-le-caractere-raciste-de-la",
@@ -43,12 +24,82 @@
           "url": "https://basta.media/assa-traore-nos-freres-etaient-des-bavures-policieres",
           "source": "Basta!",
           "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "extreme-droite",
+      "nom": "l'extrême droite",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Police et extrême droite : comment le RN a conquis les forces de l’ordre",
+          "url": "https://www.humanite.fr/politique/enquete/police-et-extreme-droite-comment-le-rn-a-conquis-les-forces-de-lordre",
+          "source": "L'Humanité",
+          "date": "2026-12-31"
         },
         {
-          "titre": "Répression du mouvement lycéen : les académies autorisées à sanctionner les élèves sans l’aval des proviseurs",
-          "url": "https://www.humanite.fr/societe/education-nationale/repression-du-mouvement-lyceen-les-academies-autorisees-a-sanctionner-les-eleves-sans-laval-des-proviseurs",
-          "source": "L'Humanité",
+          "titre": "« C'est chez moi, le monde rural » : Quand la campagne sert de faire-valoir à l'extrême droite",
+          "url": "https://basta.media/c-est-chez-moi-le-monde-rural-quand-la-campagne-sert-de-faire-valoir-a-extreme-droite-livre",
+          "source": "Basta!",
           "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "greve",
+      "nom": "les grèves",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
+          "url": "https://www.humanite.fr/social-et-economie/greve-des-urgences/le-samu-urgences-de-france-appelle-a-une-greve-nationale-le-4-janvier-pour-reclamer-plus-de-moyens",
+          "source": "L'Humanité",
+          "date": "2026-12-31"
+        },
+        {
+          "titre": "Smic, prix du gaz, cadmium… Ce qui change au 1er janvier 2027",
+          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+          "source": "L'Humanité",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse",
+      "nom": "la jeunesse en lutte",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
+          "url": "https://www.humanite.fr/politique/apprentissage/demission-de-sabrina-roubache-dix-mois-au-gouvernement-et-un-depart-sur-fond-de-mouvement-lyceen",
+          "source": "L'Humanité",
+          "date": "2026-12-31"
+        },
+        {
+          "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
+          "url": "https://basta.media/repression-du-mouvement-lyceen-un-decret-acte-la-nouvelle-derive-autoritaire-du-gouvernement",
+          "source": "Basta!",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "terre",
+      "nom": "la terre et l'eau",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+          "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+          "source": "Reporterre",
+          "date": "2026-12-31"
+        },
+        {
+          "titre": "\"Le challenge est aussi de s'équiper pour garder la santé jusqu'au bout\" : un record d'installations d'agriculteurs en Bretagne",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2026-12-30"
         }
       ]
     }

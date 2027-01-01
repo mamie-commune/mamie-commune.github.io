@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-31",
-  "titresLus": 54,
+  "maj": "2027-01-01",
+  "titresLus": 71,
   "themes": [
     {
       "id": "police",
@@ -28,38 +28,19 @@
       ]
     },
     {
-      "id": "extreme-droite",
-      "nom": "l'extrême droite",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "Police et extrême droite : comment le RN a conquis les forces de l’ordre",
-          "url": "https://www.humanite.fr/politique/enquete/police-et-extreme-droite-comment-le-rn-a-conquis-les-forces-de-lordre",
-          "source": "L'Humanité",
-          "date": "2026-12-31"
-        },
-        {
-          "titre": "« C'est chez moi, le monde rural » : Quand la campagne sert de faire-valoir à l'extrême droite",
-          "url": "https://basta.media/c-est-chez-moi-le-monde-rural-quand-la-campagne-sert-de-faire-valoir-a-extreme-droite-livre",
-          "source": "Basta!",
-          "date": "2026-12-29"
-        }
-      ]
-    },
-    {
       "id": "greve",
       "nom": "les grèves",
       "score": 2,
       "titres": [
         {
-          "titre": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
-          "url": "https://www.humanite.fr/social-et-economie/greve-des-urgences/le-samu-urgences-de-france-appelle-a-une-greve-nationale-le-4-janvier-pour-reclamer-plus-de-moyens",
+          "titre": "« Aucun travail ne mérite d’être payé au SMIC » : le quotidien d’une ASEM face à la précarité",
+          "url": "https://www.humanite.fr/social-et-economie/smic/aucun-travail-ne-merite-detre-paye-au-smic-le-quotidien-dune-asem-face-a-la-precarite",
           "source": "L'Humanité",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
-          "titre": "Smic, prix du gaz, cadmium… Ce qui change au 1er janvier 2027",
-          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+          "titre": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
+          "url": "https://www.humanite.fr/social-et-economie/greve-des-urgences/le-samu-urgences-de-france-appelle-a-une-greve-nationale-le-4-janvier-pour-reclamer-plus-de-moyens",
           "source": "L'Humanité",
           "date": "2026-12-31"
         }
@@ -71,10 +52,10 @@
       "score": 2,
       "titres": [
         {
-          "titre": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
-          "url": "https://www.humanite.fr/politique/apprentissage/demission-de-sabrina-roubache-dix-mois-au-gouvernement-et-un-depart-sur-fond-de-mouvement-lyceen",
+          "titre": "À Paris, la préfecture de police réprime encore : 35 lycées et facs sous cloche pour la rentrée",
+          "url": "https://www.humanite.fr/social-et-economie/mouvement-lyceen/a-paris-la-prefecture-de-police-reprime-encore-35-lycees-et-facs-sous-cloche-pour-la-rentree",
           "source": "L'Humanité",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
           "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
@@ -90,16 +71,16 @@
       "score": 2,
       "titres": [
         {
-          "titre": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
-          "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+          "titre": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
+          "url": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
           "source": "Reporterre",
           "date": "2026-12-31"
         },
         {
-          "titre": "\"Le challenge est aussi de s'équiper pour garder la santé jusqu'au bout\" : un record d'installations d'agriculteurs en Bretagne",
-          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Bfrance%5D",
-          "source": "franceinfo",
-          "date": "2026-12-30"
+          "titre": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+          "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+          "source": "Reporterre",
+          "date": "2026-12-31"
         }
       ]
     }

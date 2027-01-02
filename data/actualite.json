@@ -1,86 +1,48 @@
 {
-  "maj": "2027-01-01",
-  "titresLus": 71,
+  "maj": "2027-01-02",
+  "titresLus": 70,
   "themes": [
-    {
-      "id": "police",
-      "nom": "la répression policière",
-      "score": 3,
-      "titres": [
-        {
-          "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
-          "url": "https://basta.media/repression-du-mouvement-lyceen-un-decret-acte-la-nouvelle-derive-autoritaire-du-gouvernement",
-          "source": "Basta!",
-          "date": "2026-12-30"
-        },
-        {
-          "titre": "Affaire Michel Zecler : Samia El Khalfaoui revient sur le caractère raciste de la violence policière",
-          "url": "https://basta.media/affaire-michel-zecler-samia-el-khalfaoui-revient-sur-le-caractere-raciste-de-la",
-          "source": "Basta!",
-          "date": "2026-12-29"
-        },
-        {
-          "titre": "Assa Traoré : « Nos frères étaient des \"bavures policières\" »",
-          "url": "https://basta.media/assa-traore-nos-freres-etaient-des-bavures-policieres",
-          "source": "Basta!",
-          "date": "2026-12-29"
-        }
-      ]
-    },
-    {
-      "id": "greve",
-      "nom": "les grèves",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "« Aucun travail ne mérite d’être payé au SMIC » : le quotidien d’une ASEM face à la précarité",
-          "url": "https://www.humanite.fr/social-et-economie/smic/aucun-travail-ne-merite-detre-paye-au-smic-le-quotidien-dune-asem-face-a-la-precarite",
-          "source": "L'Humanité",
-          "date": "2027-01-01"
-        },
-        {
-          "titre": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
-          "url": "https://www.humanite.fr/social-et-economie/greve-des-urgences/le-samu-urgences-de-france-appelle-a-une-greve-nationale-le-4-janvier-pour-reclamer-plus-de-moyens",
-          "source": "L'Humanité",
-          "date": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "jeunesse",
-      "nom": "la jeunesse en lutte",
-      "score": 2,
-      "titres": [
-        {
-          "titre": "À Paris, la préfecture de police réprime encore : 35 lycées et facs sous cloche pour la rentrée",
-          "url": "https://www.humanite.fr/social-et-economie/mouvement-lyceen/a-paris-la-prefecture-de-police-reprime-encore-35-lycees-et-facs-sous-cloche-pour-la-rentree",
-          "source": "L'Humanité",
-          "date": "2027-01-01"
-        },
-        {
-          "titre": "Répression du mouvement lycéen : un décret acte la nouvelle dérive autoritaire du gouvernement",
-          "url": "https://basta.media/repression-du-mouvement-lyceen-un-decret-acte-la-nouvelle-derive-autoritaire-du-gouvernement",
-          "source": "Basta!",
-          "date": "2026-12-30"
-        }
-      ]
-    },
     {
       "id": "terre",
       "nom": "la terre et l'eau",
-      "score": 2,
+      "score": 3,
       "titres": [
         {
-          "titre": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
-          "url": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
-          "source": "Reporterre",
-          "date": "2026-12-31"
+          "titre": "La plus puissante bombe (non nucléaire) utilisée contre l’Iran",
+          "url": "https://www.humanite.fr/-/-/la-plus-puissante-bombe-non-nucleaire-utilisee-contre-liran",
+          "source": "L'Humanité",
+          "date": "2027-01-02"
         },
         {
           "titre": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
           "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
           "source": "Reporterre",
           "date": "2026-12-31"
+        },
+        {
+          "titre": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
+          "url": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
+          "source": "Reporterre",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "vie-chere",
+      "nom": "la vie chère",
+      "score": 2,
+      "titres": [
+        {
+          "titre": "Tempête Éric : des centaines d’évacuations, des trains bloqués et 350 000 foyers toujours privés d’électricité",
+          "url": "https://www.humanite.fr/environnement/tempetes/tempete-eric-des-centaines-devacuations-des-trains-bloques-et-350-000-foyers-toujours-prives-delectricite",
+          "source": "L'Humanité",
+          "date": "2027-01-02"
+        },
+        {
+          "titre": "Tempête Éric : au moins deux blessés et 550 000 foyers privés d'électricité",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/tempete-eric-au-moins-deux-blesses-et-550-000-foyers-prives-d-electricite_8352833.html#xtor=RSS-3-%5Bfrance%5D",
+          "source": "franceinfo",
+          "date": "2027-01-01"
         }
       ]
     }
